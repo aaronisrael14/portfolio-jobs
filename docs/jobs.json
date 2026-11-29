@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-11-28T11:53:33+00:00",
+ "updated_at": "2026-11-29T12:02:00+00:00",
  "baseline": "2026-11-02",
- "job_count": 116,
+ "job_count": 118,
  "companies": [
   {
    "name": "Able",
@@ -231,7 +231,7 @@
    "fund": "HVL, SCV I",
    "description": "AI-powered in-home virtual care agent enabling accurate and qualitative elderly care.",
    "logo": "",
-   "job_count": 15,
+   "job_count": 16,
    "status": "ok"
   },
   {
@@ -319,7 +319,7 @@
    "fund": "HVL",
    "description": "Mobile gaming platform turning popular games into skills-based, real money tournaments.",
    "logo": "",
-   "job_count": 17,
+   "job_count": 18,
    "status": "ok"
   },
   {
@@ -358,6 +358,104 @@
  ],
  "jobs": [
   {
+   "id": "971903a91a60",
+   "title": "Senior Platform Engineer",
+   "company": "Sensi AI",
+   "url": "https://www.comeet.com/jobs/sensi/E7.00F/senior-platform-engineer/5C.B6A",
+   "location": "Tel Aviv, Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "R&D",
+   "function": "Engineering",
+   "posted": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "c86b6612c369",
+   "title": "Senior UI/UX Expert",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-uiux-expert/DD.570",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Art",
+   "function": "Design",
+   "posted": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "22e7b2a15ce6",
+   "title": "Senior Backend Engineer (Optimus Team)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-backend-engineer-optimus-team/C0.471",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "R&D",
+   "function": "Engineering",
+   "posted": "2026-11-29",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "adc3cf74e2e9",
+   "title": "QA Automation Team Lead",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/qa-automation-team-lead/8C.47C",
+   "location": "Poland",
+   "region": "Europe",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "R&D",
+   "function": "Engineering",
+   "posted": "2026-11-29",
+   "first_seen": "2026-11-05"
+  },
+  {
+   "id": "34240aa57806",
+   "title": "Game Economy Team Lead (Solitaire)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/game-economy-team-lead--solitaire/DF.270",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Games",
+   "function": "Product",
+   "posted": "2026-11-29",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "ac8ba92231ea",
+   "title": "Data Scientist",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/data-scientist/26.373",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Analytics",
+   "function": "Data & AI",
+   "posted": "2026-11-29",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "f38c81ba6d75",
+   "title": "Business Analyst",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/3A.473",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Analytics",
+   "function": "Data & AI",
+   "posted": "2026-11-29",
+   "first_seen": "2026-11-02"
+  },
+  {
    "id": "e4c861b3b3c1",
    "title": "Project Coordinator",
    "company": "Sensi AI",
@@ -386,48 +484,6 @@
    "first_seen": "2026-11-02"
   },
   {
-   "id": "22e7b2a15ce6",
-   "title": "Senior Backend Engineer (Optimus Team)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-backend-engineer-optimus-team/C0.471",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "R&D",
-   "function": "Engineering",
-   "posted": "2026-11-28",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "ac8ba92231ea",
-   "title": "Data Scientist",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/data-scientist/26.373",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Analytics",
-   "function": "Data & AI",
-   "posted": "2026-11-28",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "f38c81ba6d75",
-   "title": "Business Analyst",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/3A.473",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Analytics",
-   "function": "Data & AI",
-   "posted": "2026-11-28",
-   "first_seen": "2026-11-02"
-  },
-  {
    "id": "0731e4639a0e",
    "title": "UI/UX Lead",
    "company": "Papaya",
@@ -440,20 +496,6 @@
    "function": "Design",
    "posted": "2026-11-27",
    "first_seen": "2026-11-26"
-  },
-  {
-   "id": "34240aa57806",
-   "title": "Game Economy Team Lead (Solitaire)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/game-economy-team-lead--solitaire/DF.270",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Games",
-   "function": "Product",
-   "posted": "2026-11-27",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "7a89657160d8",
@@ -664,20 +706,6 @@
    "function": "Engineering",
    "posted": "2026-11-24",
    "first_seen": "2026-11-02"
-  },
-  {
-   "id": "adc3cf74e2e9",
-   "title": "QA Automation Team Lead",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/qa-automation-team-lead/8C.47C",
-   "location": "Poland",
-   "region": "Europe",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "R&D",
-   "function": "Engineering",
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-05"
   },
   {
    "id": "1e0c102bdb8a",
