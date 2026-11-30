@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T08:56:12+00:00",
+ "updated_at": "2026-11-30T13:49:40+00:00",
  "baseline": "2026-11-02",
  "job_count": 124,
  "companies": [
@@ -132,7 +132,7 @@
    "fund": "SCV I",
    "description": "End-to-end food delivery platform that democratizes delivery in infrastructure-less areas.",
    "logo": "",
-   "job_count": 21,
+   "job_count": 22,
    "status": "ok"
   },
   {
@@ -319,7 +319,7 @@
    "fund": "HVL",
    "description": "Mobile gaming platform turning popular games into skills-based, real money tournaments.",
    "logo": "",
-   "job_count": 18,
+   "job_count": 17,
    "status": "ok"
   },
   {
@@ -414,6 +414,20 @@
    "first_seen": "2026-11-30"
   },
   {
+   "id": "adc3cf74e2e9",
+   "title": "QA Automation Team Lead",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/qa-automation-team-lead/8C.47C",
+   "location": "Poland",
+   "region": "Europe",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "R&D",
+   "function": "Engineering",
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-05"
+  },
+  {
    "id": "f38c81ba6d75",
    "title": "Business Analyst",
    "company": "Papaya",
@@ -426,6 +440,20 @@
    "function": "Data & AI",
    "posted": "2026-11-30",
    "first_seen": "2026-11-02"
+  },
+  {
+   "id": "332e71893207",
+   "title": "Data Analyst",
+   "company": "HAAT Delivery",
+   "url": "https://careers.haat.delivery/job?jobID=151",
+   "location": "Umm al-Fahm, Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "Information System (IS)",
+   "function": "Data & AI",
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "308d52e61140",
@@ -568,20 +596,6 @@
    "first_seen": "2026-11-02"
   },
   {
-   "id": "adc3cf74e2e9",
-   "title": "QA Automation Team Lead",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/qa-automation-team-lead/8C.47C",
-   "location": "Poland",
-   "region": "Europe",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "R&D",
-   "function": "Engineering",
-   "posted": "2026-11-29",
-   "first_seen": "2026-11-05"
-  },
-  {
    "id": "34240aa57806",
    "title": "Game Economy Team Lead (Solitaire)",
    "company": "Papaya",
@@ -592,20 +606,6 @@
    "workplace": "Hybrid",
    "department": "Games",
    "function": "Product",
-   "posted": "2026-11-29",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "ac8ba92231ea",
-   "title": "Data Scientist",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/data-scientist/26.373",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Analytics",
-   "function": "Data & AI",
    "posted": "2026-11-29",
    "first_seen": "2026-11-02"
   },
