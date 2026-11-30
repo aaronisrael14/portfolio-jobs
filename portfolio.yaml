@@ -27,8 +27,7 @@ companies:
     sector: AI Infrastructure
     fund: SCV II
     description: GPU virtualization and scheduling layer built for modern AI inference workloads.
-    careers: {type: none}
-    note: Site could not be checked during setup; run detect_careers.py
+    careers: {type: html, url: "https://www.runatom.ai/careers", link: "/careers/[a-z0-9-]+"}
 
   - name: Ghostlayer
     website: https://myghostlayer.com/
