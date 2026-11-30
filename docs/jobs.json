@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-11-29T12:02:00+00:00",
+ "updated_at": "2026-11-30T08:56:12+00:00",
  "baseline": "2026-11-02",
- "job_count": 118,
+ "job_count": 124,
  "companies": [
   {
    "name": "Able",
@@ -17,13 +17,13 @@
   {
    "name": "Atom",
    "website": "https://runatom.ai/",
-   "careers_url": "https://runatom.ai/",
+   "careers_url": "https://www.runatom.ai/careers",
    "sector": "AI Infrastructure",
    "fund": "SCV II",
    "description": "GPU virtualization and scheduling layer built for modern AI inference workloads.",
    "logo": "",
-   "job_count": 0,
-   "status": "none"
+   "job_count": 4,
+   "status": "ok"
   },
   {
    "name": "Ghostlayer",
@@ -132,7 +132,7 @@
    "fund": "SCV I",
    "description": "End-to-end food delivery platform that democratizes delivery in infrastructure-less areas.",
    "logo": "",
-   "job_count": 22,
+   "job_count": 21,
    "status": "ok"
   },
   {
@@ -198,7 +198,7 @@
    "fund": "SCV I",
    "description": "Usage-based billing and modern AR platform helping SaaS businesses approach complex pricing and subscription models.",
    "logo": "",
-   "job_count": 0,
+   "job_count": 4,
    "status": "ok"
   },
   {
@@ -297,7 +297,7 @@
    "fund": "HVL",
    "description": "Low-cost, power-efficient IoT platform, providing end-to-end tracking and monitoring capabilities.",
    "logo": "",
-   "job_count": 1,
+   "job_count": 0,
    "status": "ok"
   },
   {
@@ -358,6 +358,132 @@
  ],
  "jobs": [
   {
+   "id": "53c2ae2ff352",
+   "title": "Senior Fullstack Developer",
+   "company": "Vayu",
+   "url": "https://withvayu.com/job/senior-fullstack-developer/",
+   "location": "Tel Aviv, Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Engineering",
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "17ea2c1426ea",
+   "title": "Sales Development Representative",
+   "company": "Vayu",
+   "url": "https://withvayu.com/job/sales-development-representative/",
+   "location": "Tel Aviv, Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Sales & BD",
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "dbd3c0f3abcf",
+   "title": "R&D Team Lead",
+   "company": "Vayu",
+   "url": "https://withvayu.com/job/rd-team-lead/",
+   "location": "Tel Aviv, Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Engineering",
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "bb8c284c1923",
+   "title": "Customer Success & Support Specialist",
+   "company": "Vayu",
+   "url": "https://withvayu.com/job/support-specialist/",
+   "location": "Remote - EST",
+   "region": "United States",
+   "remote": true,
+   "workplace": "",
+   "department": "",
+   "function": "Customer Success",
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "f38c81ba6d75",
+   "title": "Business Analyst",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/3A.473",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Analytics",
+   "function": "Data & AI",
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "308d52e61140",
+   "title": "Technical Product Manager",
+   "company": "Atom",
+   "url": "https://www.runatom.ai/careers/technical-product-manager",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Product",
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "a2aed8a285f3",
+   "title": "Low-Level GPU Engineer",
+   "company": "Atom",
+   "url": "https://www.runatom.ai/careers/low-level-gpu-engineer",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Engineering",
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "3d7d451cba52",
+   "title": "DevOps / Platform Engineer",
+   "company": "Atom",
+   "url": "https://www.runatom.ai/careers/devops-platform-engineer",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Engineering",
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "a7805bc4b047",
+   "title": "Agentic Engineering Lead",
+   "company": "Atom",
+   "url": "https://www.runatom.ai/careers/agentic-engineering-lead",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Engineering",
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-30"
+  },
+  {
    "id": "971903a91a60",
    "title": "Senior Platform Engineer",
    "company": "Sensi AI",
@@ -370,6 +496,48 @@
    "function": "Engineering",
    "posted": "2026-11-29",
    "first_seen": "2026-11-29"
+  },
+  {
+   "id": "b87e362986c0",
+   "title": "Product Lead",
+   "company": "Sensi AI",
+   "url": "https://www.comeet.com/jobs/sensi/E7.00F/product-lead/CD.476",
+   "location": "Austin TX",
+   "region": "United States",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Product Management",
+   "function": "Product",
+   "posted": "2026-11-29",
+   "first_seen": "2026-11-06"
+  },
+  {
+   "id": "72378562e1b0",
+   "title": "Senior Backend Software Engineer",
+   "company": "Sedric",
+   "url": "https://www.comeet.com/jobs/sedric/0A.00F/senior-backend-software-engineer/EC.077",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "RnD",
+   "function": "Engineering",
+   "posted": "2026-11-29",
+   "first_seen": "2026-11-17"
+  },
+  {
+   "id": "748707dc0e3d",
+   "title": "Treasury Manager",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/treasury-manager/E0.479",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Finance",
+   "function": "Finance & Legal",
+   "posted": "2026-11-29",
+   "first_seen": "2026-11-02"
   },
   {
    "id": "c86b6612c369",
@@ -442,16 +610,16 @@
    "first_seen": "2026-11-02"
   },
   {
-   "id": "f38c81ba6d75",
-   "title": "Business Analyst",
+   "id": "7a89657160d8",
+   "title": "Customer Support Agent (Native-Level English)",
    "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/3A.473",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/customer-support-agent-native-level-english/D4.474",
    "location": "Tel Aviv",
    "region": "Israel",
    "remote": false,
    "workplace": "Hybrid",
-   "department": "Analytics",
-   "function": "Data & AI",
+   "department": "CX",
+   "function": "Customer Success",
    "posted": "2026-11-29",
    "first_seen": "2026-11-02"
   },
@@ -496,20 +664,6 @@
    "function": "Design",
    "posted": "2026-11-27",
    "first_seen": "2026-11-26"
-  },
-  {
-   "id": "7a89657160d8",
-   "title": "Customer Support Agent (Native-Level English)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/customer-support-agent-native-level-english/D4.474",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "CX",
-   "function": "Customer Success",
-   "posted": "2026-11-27",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "a69333499be5",
@@ -606,20 +760,6 @@
    "workplace": "Hybrid",
    "department": "Art",
    "function": "Design",
-   "posted": "2026-11-25",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "748707dc0e3d",
-   "title": "Treasury Manager",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/treasury-manager/E0.479",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Finance",
-   "function": "Finance & Legal",
    "posted": "2026-11-25",
    "first_seen": "2026-11-02"
   },
@@ -790,20 +930,6 @@
    "function": "Operations",
    "posted": "2026-11-23",
    "first_seen": "2026-10-28"
-  },
-  {
-   "id": "72378562e1b0",
-   "title": "Senior Backend Software Engineer",
-   "company": "Sedric",
-   "url": "https://www.comeet.com/jobs/sedric/0A.00F/senior-backend-software-engineer/EC.077",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "RnD",
-   "function": "Engineering",
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-17"
   },
   {
    "id": "14c281591e2c",
@@ -1114,20 +1240,6 @@
    "first_seen": "2026-11-16"
   },
   {
-   "id": "b16fc6e15479",
-   "title": "Software Team Lead – Finance",
-   "company": "HAAT Delivery",
-   "url": "https://careers.haat.delivery/job?jobID=186",
-   "location": "North / Center District, Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "",
-   "department": "Research and Development",
-   "function": "Finance & Legal",
-   "posted": "2026-11-16",
-   "first_seen": "2026-11-16"
-  },
-  {
    "id": "64cde0bef156",
    "title": "Senior Social Media Manager",
    "company": "HAAT Delivery",
@@ -1433,20 +1545,6 @@
    "department": "",
    "function": "Engineering",
    "posted": "2026-11-06",
-   "first_seen": "2026-11-06"
-  },
-  {
-   "id": "b87e362986c0",
-   "title": "Product Lead",
-   "company": "Sensi AI",
-   "url": "https://www.comeet.com/jobs/sensi/E7.00F/product-lead/CD.476",
-   "location": "Austin TX",
-   "region": "United States",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Product Management",
-   "function": "Product",
-   "posted": "2026-11-05",
    "first_seen": "2026-11-06"
   },
   {
@@ -1938,20 +2036,6 @@
    "function": "Data & AI",
    "posted": "2026-09-24",
    "first_seen": "2026-11-07"
-  },
-  {
-   "id": "dfc6175bc5ff",
-   "title": "Senior Backend Engineer",
-   "company": "Hoopo",
-   "url": "https://hoopo.careers.hibob.com/jobs/3bf11b4b-967b-49ba-bcab-ceb3ba8748a3",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "R&D - Software",
-   "function": "Engineering",
-   "posted": "2026-06-10",
-   "first_seen": "2026-10-28"
   },
   {
    "id": "5503b783dd90",
