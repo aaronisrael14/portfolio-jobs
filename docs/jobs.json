@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-03T02:27:13+00:00",
+ "updated_at": "2026-12-04T04:24:36+00:00",
  "baseline": "2026-11-02",
- "job_count": 129,
+ "job_count": 128,
  "companies": [
   {
    "name": "Able",
@@ -132,7 +132,7 @@
    "fund": "SCV I",
    "description": "End-to-end food delivery platform that democratizes delivery in infrastructure-less areas.",
    "logo": "",
-   "job_count": 25,
+   "job_count": 23,
    "status": "ok"
   },
   {
@@ -275,7 +275,7 @@
    "fund": "HVL",
    "description": "Property management system streamlining digital processes related to building operations.",
    "logo": "",
-   "job_count": 20,
+   "job_count": 22,
    "status": "ok"
   },
   {
@@ -319,7 +319,7 @@
    "fund": "HVL",
    "description": "Mobile gaming platform turning popular games into skills-based, real money tournaments.",
    "logo": "",
-   "job_count": 16,
+   "job_count": 15,
    "status": "ok"
   },
   {
@@ -358,18 +358,158 @@
  ],
  "jobs": [
   {
-   "id": "7aa4978496e2",
-   "title": "Senior Social Media Manager",
+   "id": "b2b29c1e77fd",
+   "title": "Data Engineer",
    "company": "HAAT Delivery",
-   "url": "https://careers.haat.delivery/job?jobID=210",
-   "location": "Umm al-Fahm / North District, Israel",
+   "url": "https://careers.haat.delivery/job?jobID=236",
+   "location": "North / Center District, Israel",
    "region": "Israel",
    "remote": false,
    "workplace": "",
+   "department": "Information System (IS)",
+   "function": "Data & AI",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "2337be1f3c02",
+   "title": "Senior Onsite Property Manager (NYC)",
+   "company": "Daisy",
+   "url": "https://www.joindaisy.com/careers/406b4e50-f980-406a-9904-c605e168afcd",
+   "location": "New York City",
+   "region": "United States",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Operations",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "7220317639ce",
+   "title": "Onsite Property Manager (Queens)",
+   "company": "Daisy",
+   "url": "https://www.joindaisy.com/careers/67d6bded-3fc9-4e43-b89b-8869f62c9363",
+   "location": "New York City",
+   "region": "United States",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Operations",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "dd30dcb15148",
+   "title": "Onsite Property Manager (NYC)",
+   "company": "Daisy",
+   "url": "https://www.joindaisy.com/careers/2930c172-ef8e-4f29-bef5-5c28523cd46e",
+   "location": "New York City",
+   "region": "United States",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Operations",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "f8b9441e9716",
+   "title": "Deployment Strategist - Compliance (Fintech)",
+   "company": "Sedric",
+   "url": "https://www.comeet.com/jobs/sedric/0A.00F/deployment-strategist---compliance-fintech/B4.57E",
+   "location": "New York",
+   "region": "United States",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Post-sales",
+   "function": "Operations",
+   "posted": "2026-12-03",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "e685781982a6",
+   "title": "Software Team Lead (Payments & Fraud)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/software-team-lead-payments--fraud/F4.477",
+   "location": "Poland",
+   "region": "Europe",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "R&D",
+   "function": "Engineering",
+   "posted": "2026-12-03",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "2d57286398de",
+   "title": "Senior Unity Engineer",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-unity-engineer/A9.14B",
+   "location": "Poland",
+   "region": "Europe",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "R&D",
+   "function": "Engineering",
+   "posted": "2026-12-03",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "adc3cf74e2e9",
+   "title": "QA Automation Team Lead",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/qa-automation-team-lead/8C.47C",
+   "location": "Poland",
+   "region": "Europe",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "R&D",
+   "function": "Engineering",
+   "posted": "2026-12-03",
+   "first_seen": "2026-11-05"
+  },
+  {
+   "id": "ba2ab3161b80",
+   "title": "Internal Communications and Employer Branding Manager (Maternity Leave Cover)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/internal-communications-and-employer-branding-manager-maternity-leave-cover/65.57E",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
    "department": "Marketing",
    "function": "Marketing",
    "posted": "2026-12-03",
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-11-17"
+  },
+  {
+   "id": "34240aa57806",
+   "title": "Game Economy Team Lead (Solitaire)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/game-economy-team-lead--solitaire/DF.270",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Games",
+   "function": "Product",
+   "posted": "2026-12-03",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "f38c81ba6d75",
+   "title": "Business Analyst",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/3A.473",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Analytics",
+   "function": "Data & AI",
+   "posted": "2026-12-03",
+   "first_seen": "2026-11-02"
   },
   {
    "id": "971903a91a60",
@@ -414,48 +554,6 @@
    "first_seen": "2026-11-17"
   },
   {
-   "id": "748707dc0e3d",
-   "title": "Treasury Manager",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/treasury-manager/E0.479",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Finance",
-   "function": "Finance & Legal",
-   "posted": "2026-12-02",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "e685781982a6",
-   "title": "Software Team Lead (Payments & Fraud)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/software-team-lead-payments--fraud/F4.477",
-   "location": "Poland",
-   "region": "Europe",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "R&D",
-   "function": "Engineering",
-   "posted": "2026-12-02",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "adc3cf74e2e9",
-   "title": "QA Automation Team Lead",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/qa-automation-team-lead/8C.47C",
-   "location": "Poland",
-   "region": "Europe",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "R&D",
-   "function": "Engineering",
-   "posted": "2026-12-02",
-   "first_seen": "2026-11-05"
-  },
-  {
    "id": "7ca0d9cfeec4",
    "title": "Privacy & Compliance Counsel",
    "company": "Papaya",
@@ -470,20 +568,6 @@
    "first_seen": "2026-11-06"
   },
   {
-   "id": "34240aa57806",
-   "title": "Game Economy Team Lead (Solitaire)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/game-economy-team-lead--solitaire/DF.270",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Games",
-   "function": "Product",
-   "posted": "2026-12-02",
-   "first_seen": "2026-11-02"
-  },
-  {
    "id": "7a89657160d8",
    "title": "Customer Support Agent (Native-Level English)",
    "company": "Papaya",
@@ -494,20 +578,6 @@
    "workplace": "Hybrid",
    "department": "CX",
    "function": "Customer Success",
-   "posted": "2026-12-02",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "f38c81ba6d75",
-   "title": "Business Analyst",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/3A.473",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Analytics",
-   "function": "Data & AI",
    "posted": "2026-12-02",
    "first_seen": "2026-11-02"
   },
@@ -1100,34 +1170,6 @@
    "first_seen": "2026-11-17"
   },
   {
-   "id": "f8b9441e9716",
-   "title": "Deployment Strategist - Compliance (Fintech)",
-   "company": "Sedric",
-   "url": "https://www.comeet.com/jobs/sedric/0A.00F/deployment-strategist---compliance-fintech/B4.57E",
-   "location": "New York",
-   "region": "United States",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Post-sales",
-   "function": "Operations",
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "ba2ab3161b80",
-   "title": "Internal Communications and Employer Branding Manager (Maternity Leave Cover)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/internal-communications-and-employer-branding-manager-maternity-leave-cover/65.57E",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Marketing",
-   "function": "Marketing",
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-17"
-  },
-  {
    "id": "1ac5e87272b3",
    "title": "Revenue Operations",
    "company": "Matia",
@@ -1170,20 +1212,6 @@
    "first_seen": "2026-11-20"
   },
   {
-   "id": "c448a27a4e8e",
-   "title": "Onsite Property Manager",
-   "company": "Daisy",
-   "url": "https://www.joindaisy.com/careers/67d6bded-3fc9-4e43-b89b-8869f62c9363",
-   "location": "New York City",
-   "region": "United States",
-   "remote": false,
-   "workplace": "",
-   "department": "",
-   "function": "Operations",
-   "posted": "2026-11-20",
-   "first_seen": "2026-11-20"
-  },
-  {
    "id": "e2f2a09988af",
    "title": "VP Product",
    "company": "Papaya",
@@ -1194,20 +1222,6 @@
    "workplace": "Hybrid",
    "department": "Product",
    "function": "Product",
-   "posted": "2026-11-19",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "2d57286398de",
-   "title": "Senior Unity Engineer",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-unity-engineer/A9.14B",
-   "location": "Poland",
-   "region": "Europe",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "R&D",
-   "function": "Engineering",
    "posted": "2026-11-19",
    "first_seen": "2026-11-02"
   },
@@ -1478,20 +1492,6 @@
    "first_seen": "2026-11-16"
   },
   {
-   "id": "8a0d4b639edd",
-   "title": "Marketing Designer",
-   "company": "HAAT Delivery",
-   "url": "https://careers.haat.delivery/job?jobID=213",
-   "location": "Haifa / Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Marketing",
-   "function": "Design",
-   "posted": "2026-11-16",
-   "first_seen": "2026-11-16"
-  },
-  {
    "id": "a4e1b709800d",
    "title": "Key Account Manager",
    "company": "HAAT Delivery",
@@ -1502,20 +1502,6 @@
    "workplace": "",
    "department": "Commercial",
    "function": "Sales & BD",
-   "posted": "2026-11-16",
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "f5dcedaeb633",
-   "title": "Equipment Distribution Driver",
-   "company": "HAAT Delivery",
-   "url": "https://careers.haat.delivery/job?jobID=228",
-   "location": "North / Center District, Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "",
-   "department": "Operations (OPS)",
-   "function": "Operations",
    "posted": "2026-11-16",
    "first_seen": "2026-11-16"
   },
