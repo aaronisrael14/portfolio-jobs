@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T04:24:36+00:00",
+ "updated_at": "2026-12-05T12:04:07+00:00",
  "baseline": "2026-11-02",
  "job_count": 128,
  "companies": [
@@ -358,6 +358,48 @@
  ],
  "jobs": [
   {
+   "id": "2d57286398de",
+   "title": "Senior Unity Engineer",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-unity-engineer/A9.14B",
+   "location": "Poland",
+   "region": "Europe",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "R&D",
+   "function": "Engineering",
+   "posted": "2026-12-05",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "adc3cf74e2e9",
+   "title": "QA Automation Team Lead",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/qa-automation-team-lead/8C.47C",
+   "location": "Poland",
+   "region": "Europe",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "R&D",
+   "function": "Engineering",
+   "posted": "2026-12-04",
+   "first_seen": "2026-11-05"
+  },
+  {
+   "id": "34240aa57806",
+   "title": "Game Economy Team Lead (Solitaire)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/game-economy-team-lead--solitaire/DF.270",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Games",
+   "function": "Product",
+   "posted": "2026-12-04",
+   "first_seen": "2026-11-02"
+  },
+  {
    "id": "b2b29c1e77fd",
    "title": "Data Engineer",
    "company": "HAAT Delivery",
@@ -442,34 +484,6 @@
    "first_seen": "2026-11-02"
   },
   {
-   "id": "2d57286398de",
-   "title": "Senior Unity Engineer",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-unity-engineer/A9.14B",
-   "location": "Poland",
-   "region": "Europe",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "R&D",
-   "function": "Engineering",
-   "posted": "2026-12-03",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "adc3cf74e2e9",
-   "title": "QA Automation Team Lead",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/qa-automation-team-lead/8C.47C",
-   "location": "Poland",
-   "region": "Europe",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "R&D",
-   "function": "Engineering",
-   "posted": "2026-12-03",
-   "first_seen": "2026-11-05"
-  },
-  {
    "id": "ba2ab3161b80",
    "title": "Internal Communications and Employer Branding Manager (Maternity Leave Cover)",
    "company": "Papaya",
@@ -482,20 +496,6 @@
    "function": "Marketing",
    "posted": "2026-12-03",
    "first_seen": "2026-11-17"
-  },
-  {
-   "id": "34240aa57806",
-   "title": "Game Economy Team Lead (Solitaire)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/game-economy-team-lead--solitaire/DF.270",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Games",
-   "function": "Product",
-   "posted": "2026-12-03",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "f38c81ba6d75",
