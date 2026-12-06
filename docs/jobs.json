@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T12:04:07+00:00",
+ "updated_at": "2026-12-06T12:00:28+00:00",
  "baseline": "2026-11-02",
  "job_count": 128,
  "companies": [
@@ -144,7 +144,8 @@
    "description": "Developing the commercial software backbone for the building trades.",
    "logo": "",
    "job_count": 7,
-   "status": "ok"
+   "status": "error",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://materialspace.io/careers"
   },
   {
    "name": "Matia",
@@ -242,7 +243,7 @@
    "fund": "HVL",
    "description": "Real-time data-driven programmatic user acquisition and DSP retargeting tools that enable LTV-optimized audience targeting.",
    "logo": "",
-   "job_count": 9,
+   "job_count": 10,
    "status": "ok"
   },
   {
@@ -308,7 +309,7 @@
    "fund": "HVL",
    "description": "Holistic digital platform redesigning couples' therapy for the modern world.",
    "logo": "",
-   "job_count": 3,
+   "job_count": 2,
    "status": "ok"
   },
   {
@@ -358,6 +359,62 @@
  ],
  "jobs": [
   {
+   "id": "ba2ab3161b80",
+   "title": "Internal Communications and Employer Branding Manager (Maternity Leave Cover)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/internal-communications-and-employer-branding-manager-maternity-leave-cover/65.57E",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Marketing",
+   "function": "Marketing",
+   "posted": "2026-12-06",
+   "first_seen": "2026-11-17"
+  },
+  {
+   "id": "cee9dad4ecac",
+   "title": "Senior Big Data Engineer",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-big-data-engineer/1D.053",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Engineering",
+   "function": "Data & AI",
+   "posted": "2026-12-06",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "d4e1ffb263ae",
+   "title": "Senior Account Manager",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-account-manager/DD.277",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Growth",
+   "function": "Sales & BD",
+   "posted": "2026-12-06",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "1b0facb115e0",
+   "title": "Junior User Acquisition Manager",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/junior-user-acquisition-manager/06.A34",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Performance",
+   "function": "Marketing",
+   "posted": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
    "id": "2d57286398de",
    "title": "Senior Unity Engineer",
    "company": "Papaya",
@@ -368,6 +425,20 @@
    "workplace": "Hybrid",
    "department": "R&D",
    "function": "Engineering",
+   "posted": "2026-12-05",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "f38c81ba6d75",
+   "title": "Business Analyst",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/3A.473",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Analytics",
+   "function": "Data & AI",
    "posted": "2026-12-05",
    "first_seen": "2026-11-02"
   },
@@ -484,34 +555,6 @@
    "first_seen": "2026-11-02"
   },
   {
-   "id": "ba2ab3161b80",
-   "title": "Internal Communications and Employer Branding Manager (Maternity Leave Cover)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/internal-communications-and-employer-branding-manager-maternity-leave-cover/65.57E",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Marketing",
-   "function": "Marketing",
-   "posted": "2026-12-03",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "f38c81ba6d75",
-   "title": "Business Analyst",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/3A.473",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Analytics",
-   "function": "Data & AI",
-   "posted": "2026-12-03",
-   "first_seen": "2026-11-02"
-  },
-  {
    "id": "971903a91a60",
    "title": "Senior Platform Engineer",
    "company": "Sensi AI",
@@ -594,20 +637,6 @@
    "function": "Sales & BD",
    "posted": "2026-12-02",
    "first_seen": "2026-12-03"
-  },
-  {
-   "id": "cee9dad4ecac",
-   "title": "Senior Big Data Engineer",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-big-data-engineer/1D.053",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Engineering",
-   "function": "Data & AI",
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-01"
   },
   {
    "id": "e4dd7ebc516d",
@@ -1209,7 +1238,9 @@
    "department": "",
    "function": "Sales & BD",
    "posted": "2026-11-20",
-   "first_seen": "2026-11-20"
+   "first_seen": "2026-11-20",
+   "stale": true,
+   "stale_since": "2026-12-06"
   },
   {
    "id": "e2f2a09988af",
@@ -1237,7 +1268,9 @@
    "department": "",
    "function": "Sales & BD",
    "posted": "2026-11-19",
-   "first_seen": "2026-11-19"
+   "first_seen": "2026-11-19",
+   "stale": true,
+   "stale_since": "2026-12-06"
   },
   {
    "id": "f0421ec230e3",
@@ -1250,20 +1283,6 @@
    "workplace": "Hybrid",
    "department": "Performance",
    "function": "Marketing",
-   "posted": "2026-11-19",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "d4e1ffb263ae",
-   "title": "Senior Account Manager",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-account-manager/DD.277",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Growth",
-   "function": "Sales & BD",
    "posted": "2026-11-19",
    "first_seen": "2026-11-02"
   },
@@ -1657,7 +1676,9 @@
    "department": "",
    "function": "Sales & BD",
    "posted": "2026-11-02",
-   "first_seen": "2026-11-02"
+   "first_seen": "2026-11-02",
+   "stale": true,
+   "stale_since": "2026-12-06"
   },
   {
    "id": "61ff00a3a8c8",
@@ -2021,7 +2042,9 @@
    "department": "",
    "function": "Engineering",
    "posted": "2026-10-28",
-   "first_seen": "2026-10-28"
+   "first_seen": "2026-10-28",
+   "stale": true,
+   "stale_since": "2026-12-06"
   },
   {
    "id": "3c2963e01c76",
@@ -2035,7 +2058,9 @@
    "department": "",
    "function": "Product",
    "posted": "2026-10-28",
-   "first_seen": "2026-10-28"
+   "first_seen": "2026-10-28",
+   "stale": true,
+   "stale_since": "2026-12-06"
   },
   {
    "id": "ac9793230d50",
@@ -2049,7 +2074,9 @@
    "department": "",
    "function": "Operations",
    "posted": "2026-10-28",
-   "first_seen": "2026-10-28"
+   "first_seen": "2026-10-28",
+   "stale": true,
+   "stale_since": "2026-12-06"
   },
   {
    "id": "954dfc425956",
@@ -2063,7 +2090,9 @@
    "department": "",
    "function": "Operations",
    "posted": "2026-10-28",
-   "first_seen": "2026-10-28"
+   "first_seen": "2026-10-28",
+   "stale": true,
+   "stale_since": "2026-12-06"
   },
   {
    "id": "cc6a606ff45c",
@@ -2078,20 +2107,6 @@
    "function": "Engineering",
    "posted": "2026-09-28",
    "first_seen": "2026-10-28"
-  },
-  {
-   "id": "fca0ad2fabc6",
-   "title": "AI Data Lead",
-   "company": "Our Ritual",
-   "url": "https://jobs.ashbyhq.com/OurRitual/58416278-9c6b-4e9c-8576-91f8c4e81978",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Data & Analytics",
-   "function": "Data & AI",
-   "posted": "2026-09-24",
-   "first_seen": "2026-11-07"
   },
   {
    "id": "5503b783dd90",
