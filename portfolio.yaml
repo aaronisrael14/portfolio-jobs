@@ -108,7 +108,7 @@ companies:
     sector: Construction Tech
     fund: SCV I
     description: Developing the commercial software backbone for the building trades.
-    careers: {type: html, url: "https://materialspace.io/careers", link: "/careers/[a-z0-9-]+"}
+    careers: {type: html, url: "https://www.materialspace.io/careers", link: "/careers/[a-z0-9-]+"}
 
   - name: Matia
     website: https://www.matia.io/
