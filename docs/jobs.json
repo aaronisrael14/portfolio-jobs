@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-07T09:02:42+00:00",
+ "updated_at": "2026-12-07T13:37:03+00:00",
  "baseline": "2026-11-02",
- "job_count": 127,
+ "job_count": 128,
  "companies": [
   {
    "name": "Able",
@@ -154,7 +154,7 @@
    "fund": "SCV I",
    "description": "Automating data pipelines from data ingestion to model deployment, ensuring efficient and scalable data operations.",
    "logo": "",
-   "job_count": 7,
+   "job_count": 8,
    "status": "ok"
   },
   {
@@ -358,6 +358,20 @@
  ],
  "jobs": [
   {
+   "id": "23cc2db140d4",
+   "title": "Senior Unity Engineer",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-unity-engineer/C7.37F",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "R&D",
+   "function": "Engineering",
+   "posted": "2026-12-07",
+   "first_seen": "2026-11-02"
+  },
+  {
    "id": "c86b6612c369",
    "title": "Senior UI/UX Expert",
    "company": "Papaya",
@@ -384,6 +398,20 @@
    "function": "Marketing",
    "posted": "2026-12-07",
    "first_seen": "2026-11-02"
+  },
+  {
+   "id": "151ed13ad512",
+   "title": "Technical Support Engineer",
+   "company": "Matia",
+   "url": "https://jobs.ashbyhq.com/matia/948154e5-4a75-4e09-821a-992bae22815b",
+   "location": "NY / Miami / US Remote",
+   "region": "United States",
+   "remote": true,
+   "workplace": "",
+   "department": "Product",
+   "function": "Customer Success",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-07"
   },
   {
    "id": "b7ae1ebcef4c",
@@ -1182,20 +1210,6 @@
    "function": "Sales & BD",
    "posted": "2026-11-24",
    "first_seen": "2026-11-17"
-  },
-  {
-   "id": "23cc2db140d4",
-   "title": "Senior Unity Engineer",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-unity-engineer/C7.37F",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "R&D",
-   "function": "Engineering",
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "46d08892b548",
