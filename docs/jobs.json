@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-06T12:00:28+00:00",
+ "updated_at": "2026-12-07T09:02:42+00:00",
  "baseline": "2026-11-02",
- "job_count": 128,
+ "job_count": 127,
  "companies": [
   {
    "name": "Able",
@@ -138,14 +138,13 @@
   {
    "name": "Materialspace",
    "website": "https://www.materialspace.io/",
-   "careers_url": "https://materialspace.io/careers",
+   "careers_url": "https://www.materialspace.io/careers",
    "sector": "Construction Tech",
    "fund": "SCV I",
    "description": "Developing the commercial software backbone for the building trades.",
    "logo": "",
-   "job_count": 7,
-   "status": "error",
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://materialspace.io/careers"
+   "job_count": 6,
+   "status": "ok"
   },
   {
    "name": "Matia",
@@ -359,6 +358,146 @@
  ],
  "jobs": [
   {
+   "id": "c86b6612c369",
+   "title": "Senior UI/UX Expert",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-uiux-expert/DD.570",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Art",
+   "function": "Design",
+   "posted": "2026-12-07",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "1e0c102bdb8a",
+   "title": "Director of Performance",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/director-of-performance/91.371",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Marketing",
+   "function": "Marketing",
+   "posted": "2026-12-07",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "b7ae1ebcef4c",
+   "title": "Staff AI Engineer",
+   "company": "Materialspace",
+   "url": "https://www.materialspace.io/careers/staff-ai-engineer",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Engineering",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "f4583197d5fa",
+   "title": "Solutions Engineer",
+   "company": "Materialspace",
+   "url": "https://www.materialspace.io/careers/solutions-engineer",
+   "location": "Tel Aviv, Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Sales & BD",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "f0f15752d622",
+   "title": "Senior Product Manager",
+   "company": "Materialspace",
+   "url": "https://www.materialspace.io/careers/senior-ai-product-manager",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Product",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "39974ff85e63",
+   "title": "Operations Lead (Entry Level)",
+   "company": "Materialspace",
+   "url": "https://www.materialspace.io/careers/operations-lead",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Operations",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "55b527b62edd",
+   "title": "Business Operations Manager",
+   "company": "Materialspace",
+   "url": "https://www.materialspace.io/careers/operations-service-delivery-manager-mid-senior",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Operations",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "8e2fd8a057dd",
+   "title": "Account Executive (US, Remote)",
+   "company": "Materialspace",
+   "url": "https://www.materialspace.io/careers/account-executive",
+   "location": "Remote",
+   "region": "",
+   "remote": true,
+   "workplace": "",
+   "department": "",
+   "function": "Sales & BD",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "cee9dad4ecac",
+   "title": "Senior Big Data Engineer",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-big-data-engineer/1D.053",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Engineering",
+   "function": "Data & AI",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "1b0facb115e0",
+   "title": "Junior User Acquisition Manager",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/junior-user-acquisition-manager/06.A34",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Performance",
+   "function": "Marketing",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-06"
+  },
+  {
    "id": "ba2ab3161b80",
    "title": "Internal Communications and Employer Branding Manager (Maternity Leave Cover)",
    "company": "Papaya",
@@ -373,18 +512,18 @@
    "first_seen": "2026-11-17"
   },
   {
-   "id": "cee9dad4ecac",
-   "title": "Senior Big Data Engineer",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-big-data-engineer/1D.053",
-   "location": "Israel",
+   "id": "34240aa57806",
+   "title": "Game Economy Team Lead (Solitaire)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/game-economy-team-lead--solitaire/DF.270",
+   "location": "Tel Aviv",
    "region": "Israel",
    "remote": false,
    "workplace": "Hybrid",
-   "department": "Engineering",
-   "function": "Data & AI",
+   "department": "Games",
+   "function": "Product",
    "posted": "2026-12-06",
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-11-02"
   },
   {
    "id": "d4e1ffb263ae",
@@ -401,18 +540,18 @@
    "first_seen": "2026-11-02"
   },
   {
-   "id": "1b0facb115e0",
-   "title": "Junior User Acquisition Manager",
+   "id": "3f6b1dc417b0",
+   "title": "Machine Learning Engineer",
    "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/junior-user-acquisition-manager/06.A34",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/machine-learning-engineer/52.E58",
    "location": "Israel",
    "region": "Israel",
    "remote": false,
    "workplace": "Hybrid",
-   "department": "Performance",
-   "function": "Marketing",
+   "department": "Engineering",
+   "function": "Data & AI",
    "posted": "2026-12-06",
-   "first_seen": "2026-12-06"
+   "first_seen": "2026-11-19"
   },
   {
    "id": "2d57286398de",
@@ -455,20 +594,6 @@
    "function": "Engineering",
    "posted": "2026-12-04",
    "first_seen": "2026-11-05"
-  },
-  {
-   "id": "34240aa57806",
-   "title": "Game Economy Team Lead (Solitaire)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/game-economy-team-lead--solitaire/DF.270",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Games",
-   "function": "Product",
-   "posted": "2026-12-04",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "b2b29c1e77fd",
@@ -723,20 +848,6 @@
    "first_seen": "2026-11-02"
   },
   {
-   "id": "c86b6612c369",
-   "title": "Senior UI/UX Expert",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-uiux-expert/DD.570",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Art",
-   "function": "Design",
-   "posted": "2026-12-01",
-   "first_seen": "2026-11-29"
-  },
-  {
    "id": "0c64ba82a7a2",
    "title": "Social Media Team Manager",
    "company": "HAAT Delivery",
@@ -819,20 +930,6 @@
    "function": "Operations",
    "posted": "2026-12-01",
    "first_seen": "2026-12-01"
-  },
-  {
-   "id": "3f6b1dc417b0",
-   "title": "Machine Learning Engineer",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/machine-learning-engineer/52.E58",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Engineering",
-   "function": "Data & AI",
-   "posted": "2026-12-01",
-   "first_seen": "2026-11-19"
   },
   {
    "id": "53c2ae2ff352",
@@ -1101,20 +1198,6 @@
    "first_seen": "2026-11-02"
   },
   {
-   "id": "1e0c102bdb8a",
-   "title": "Director of Performance",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/director-of-performance/91.371",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Marketing",
-   "function": "Marketing",
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-02"
-  },
-  {
    "id": "46d08892b548",
    "title": "Customer Success Manager",
    "company": "Matia",
@@ -1227,22 +1310,6 @@
    "first_seen": "2026-11-22"
   },
   {
-   "id": "aee3357b2938",
-   "title": "Account Executive (US or Israel, Remote)",
-   "company": "Materialspace",
-   "url": "https://materialspace.io/careers/account-executive",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "",
-   "department": "",
-   "function": "Sales & BD",
-   "posted": "2026-11-20",
-   "first_seen": "2026-11-20",
-   "stale": true,
-   "stale_since": "2026-12-06"
-  },
-  {
    "id": "e2f2a09988af",
    "title": "VP Product",
    "company": "Papaya",
@@ -1255,22 +1322,6 @@
    "function": "Product",
    "posted": "2026-11-19",
    "first_seen": "2026-11-02"
-  },
-  {
-   "id": "f04c8c70e2bf",
-   "title": "Entry-Level SDR (Sales Development Representative)",
-   "company": "Materialspace",
-   "url": "https://materialspace.io/careers/entry-level-sdr-sales-development-representative",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "",
-   "department": "",
-   "function": "Sales & BD",
-   "posted": "2026-11-19",
-   "first_seen": "2026-11-19",
-   "stale": true,
-   "stale_since": "2026-12-06"
   },
   {
    "id": "f0421ec230e3",
@@ -1665,22 +1716,6 @@
    "first_seen": "2026-11-02"
   },
   {
-   "id": "a1f1c58c79c8",
-   "title": "Solutions Engineer",
-   "company": "Materialspace",
-   "url": "https://materialspace.io/careers/solutions-engineer",
-   "location": "Tel Aviv, Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "",
-   "department": "",
-   "function": "Sales & BD",
-   "posted": "2026-11-02",
-   "first_seen": "2026-11-02",
-   "stale": true,
-   "stale_since": "2026-12-06"
-  },
-  {
    "id": "61ff00a3a8c8",
    "title": "VP of Marketing",
    "company": "Daisy",
@@ -2029,70 +2064,6 @@
    "function": "Engineering",
    "posted": "2026-10-28",
    "first_seen": "2026-10-28"
-  },
-  {
-   "id": "5dc352caf0d6",
-   "title": "Staff AI Engineer",
-   "company": "Materialspace",
-   "url": "https://materialspace.io/careers/staff-ai-engineer",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "",
-   "department": "",
-   "function": "Engineering",
-   "posted": "2026-10-28",
-   "first_seen": "2026-10-28",
-   "stale": true,
-   "stale_since": "2026-12-06"
-  },
-  {
-   "id": "3c2963e01c76",
-   "title": "Senior Product Manager",
-   "company": "Materialspace",
-   "url": "https://materialspace.io/careers/senior-ai-product-manager",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "",
-   "department": "",
-   "function": "Product",
-   "posted": "2026-10-28",
-   "first_seen": "2026-10-28",
-   "stale": true,
-   "stale_since": "2026-12-06"
-  },
-  {
-   "id": "ac9793230d50",
-   "title": "Operations Lead (Entry Level)",
-   "company": "Materialspace",
-   "url": "https://materialspace.io/careers/operations-lead",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "",
-   "department": "",
-   "function": "Operations",
-   "posted": "2026-10-28",
-   "first_seen": "2026-10-28",
-   "stale": true,
-   "stale_since": "2026-12-06"
-  },
-  {
-   "id": "954dfc425956",
-   "title": "Business Operations Manager (Mid–Senior)",
-   "company": "Materialspace",
-   "url": "https://materialspace.io/careers/operations-service-delivery-manager-mid-senior",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "",
-   "department": "",
-   "function": "Operations",
-   "posted": "2026-10-28",
-   "first_seen": "2026-10-28",
-   "stale": true,
-   "stale_since": "2026-12-06"
   },
   {
    "id": "cc6a606ff45c",
