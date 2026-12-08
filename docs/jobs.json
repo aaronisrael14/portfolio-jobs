@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-07T13:37:03+00:00",
+ "updated_at": "2026-12-08T14:32:55+00:00",
  "baseline": "2026-11-02",
- "job_count": 128,
+ "job_count": 127,
  "companies": [
   {
    "name": "Able",
@@ -319,7 +319,7 @@
    "fund": "HVL",
    "description": "Mobile gaming platform turning popular games into skills-based, real money tournaments.",
    "logo": "",
-   "job_count": 15,
+   "job_count": 14,
    "status": "ok"
   },
   {
@@ -358,18 +358,130 @@
  ],
  "jobs": [
   {
-   "id": "23cc2db140d4",
-   "title": "Senior Unity Engineer",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-unity-engineer/C7.37F",
+   "id": "4ebc948f7add",
+   "title": "AI Engineering Tech Lead – Hands-on",
+   "company": "Sedric",
+   "url": "https://www.comeet.com/jobs/sedric/0A.00F/ai-engineering-tech-lead--hands-on/6D.F63",
    "location": "Tel Aviv",
    "region": "Israel",
    "remote": false,
    "workplace": "Hybrid",
-   "department": "R&D",
+   "department": "RnD",
+   "function": "Engineering",
+   "posted": "2026-12-08",
+   "first_seen": "2026-10-28"
+  },
+  {
+   "id": "34240aa57806",
+   "title": "Game Economy Team Lead (Solitaire)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/game-economy-team-lead--solitaire/DF.270",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Games",
+   "function": "Product",
+   "posted": "2026-12-08",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "7a89657160d8",
+   "title": "Customer Support Agent (Native-Level English)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/customer-support-agent-native-level-english/D4.474",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "CX",
+   "function": "Customer Success",
+   "posted": "2026-12-08",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "090e49ea16d0",
+   "title": "CX Operations Manager",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/cx-operations-manager/14.67A",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "CX",
+   "function": "Customer Success",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "cee9dad4ecac",
+   "title": "Senior Big Data Engineer",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-big-data-engineer/1D.053",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Engineering",
+   "function": "Data & AI",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "3f6b1dc417b0",
+   "title": "Machine Learning Engineer",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/machine-learning-engineer/52.E58",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Engineering",
+   "function": "Data & AI",
+   "posted": "2026-12-08",
+   "first_seen": "2026-11-19"
+  },
+  {
+   "id": "1b0facb115e0",
+   "title": "Junior User Acquisition Manager",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/junior-user-acquisition-manager/06.A34",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Performance",
+   "function": "Marketing",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "72378562e1b0",
+   "title": "Senior Backend Software Engineer",
+   "company": "Sedric",
+   "url": "https://www.comeet.com/jobs/sedric/0A.00F/senior-backend-software-engineer/EC.077",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "RnD",
    "function": "Engineering",
    "posted": "2026-12-07",
-   "first_seen": "2026-11-02"
+   "first_seen": "2026-11-17"
+  },
+  {
+   "id": "0731e4639a0e",
+   "title": "UI/UX Lead",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/uiux-lead/CD.578",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Art",
+   "function": "Design",
+   "posted": "2026-12-07",
+   "first_seen": "2026-11-26"
   },
   {
    "id": "c86b6612c369",
@@ -384,6 +496,20 @@
    "function": "Design",
    "posted": "2026-12-07",
    "first_seen": "2026-11-29"
+  },
+  {
+   "id": "adc3cf74e2e9",
+   "title": "QA Automation Team Lead",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/qa-automation-team-lead/8C.47C",
+   "location": "Poland",
+   "region": "Europe",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "R&D",
+   "function": "Engineering",
+   "posted": "2026-12-07",
+   "first_seen": "2026-11-05"
   },
   {
    "id": "1e0c102bdb8a",
@@ -407,7 +533,7 @@
    "location": "NY / Miami / US Remote",
    "region": "United States",
    "remote": true,
-   "workplace": "",
+   "workplace": "Hybrid",
    "department": "Product",
    "function": "Customer Success",
    "posted": "2026-12-07",
@@ -498,34 +624,6 @@
    "first_seen": "2026-12-07"
   },
   {
-   "id": "cee9dad4ecac",
-   "title": "Senior Big Data Engineer",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-big-data-engineer/1D.053",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Engineering",
-   "function": "Data & AI",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "1b0facb115e0",
-   "title": "Junior User Acquisition Manager",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/junior-user-acquisition-manager/06.A34",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Performance",
-   "function": "Marketing",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-06"
-  },
-  {
    "id": "ba2ab3161b80",
    "title": "Internal Communications and Employer Branding Manager (Maternity Leave Cover)",
    "company": "Papaya",
@@ -540,20 +638,6 @@
    "first_seen": "2026-11-17"
   },
   {
-   "id": "34240aa57806",
-   "title": "Game Economy Team Lead (Solitaire)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/game-economy-team-lead--solitaire/DF.270",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Games",
-   "function": "Product",
-   "posted": "2026-12-06",
-   "first_seen": "2026-11-02"
-  },
-  {
    "id": "d4e1ffb263ae",
    "title": "Senior Account Manager",
    "company": "BigaBid",
@@ -566,20 +650,6 @@
    "function": "Sales & BD",
    "posted": "2026-12-06",
    "first_seen": "2026-11-02"
-  },
-  {
-   "id": "3f6b1dc417b0",
-   "title": "Machine Learning Engineer",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/machine-learning-engineer/52.E58",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Engineering",
-   "function": "Data & AI",
-   "posted": "2026-12-06",
-   "first_seen": "2026-11-19"
   },
   {
    "id": "2d57286398de",
@@ -608,20 +678,6 @@
    "function": "Data & AI",
    "posted": "2026-12-05",
    "first_seen": "2026-11-02"
-  },
-  {
-   "id": "adc3cf74e2e9",
-   "title": "QA Automation Team Lead",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/qa-automation-team-lead/8C.47C",
-   "location": "Poland",
-   "region": "Europe",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "R&D",
-   "function": "Engineering",
-   "posted": "2026-12-04",
-   "first_seen": "2026-11-05"
   },
   {
    "id": "b2b29c1e77fd",
@@ -764,20 +820,6 @@
    "first_seen": "2026-11-06"
   },
   {
-   "id": "7a89657160d8",
-   "title": "Customer Support Agent (Native-Level English)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/customer-support-agent-native-level-english/D4.474",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "CX",
-   "function": "Customer Success",
-   "posted": "2026-12-02",
-   "first_seen": "2026-11-02"
-  },
-  {
    "id": "e30b3b486a44",
    "title": "Account Executive",
    "company": "Matia",
@@ -818,48 +860,6 @@
    "function": "Product",
    "posted": "2026-12-01",
    "first_seen": "2026-11-06"
-  },
-  {
-   "id": "72378562e1b0",
-   "title": "Senior Backend Software Engineer",
-   "company": "Sedric",
-   "url": "https://www.comeet.com/jobs/sedric/0A.00F/senior-backend-software-engineer/EC.077",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "RnD",
-   "function": "Engineering",
-   "posted": "2026-12-01",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "4ebc948f7add",
-   "title": "AI Engineering Tech Lead – Hands-on",
-   "company": "Sedric",
-   "url": "https://www.comeet.com/jobs/sedric/0A.00F/ai-engineering-tech-lead--hands-on/6D.F63",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "RnD",
-   "function": "Engineering",
-   "posted": "2026-12-01",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "id": "0731e4639a0e",
-   "title": "UI/UX Lead",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/uiux-lead/CD.578",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Art",
-   "function": "Design",
-   "posted": "2026-12-01",
-   "first_seen": "2026-11-26"
   },
   {
    "id": "13b444036db6",
@@ -1070,20 +1070,6 @@
    "function": "Engineering",
    "posted": "2026-11-30",
    "first_seen": "2026-11-30"
-  },
-  {
-   "id": "22e7b2a15ce6",
-   "title": "Senior Backend Engineer (Optimus Team)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-backend-engineer-optimus-team/C0.471",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "R&D",
-   "function": "Engineering",
-   "posted": "2026-11-29",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "e4c861b3b3c1",
