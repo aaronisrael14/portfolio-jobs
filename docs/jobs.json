@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-08T14:32:55+00:00",
+ "updated_at": "2026-12-09T16:52:52+00:00",
  "baseline": "2026-11-02",
- "job_count": 127,
+ "job_count": 109,
  "companies": [
   {
    "name": "Able",
@@ -132,7 +132,7 @@
    "fund": "SCV I",
    "description": "End-to-end food delivery platform that democratizes delivery in infrastructure-less areas.",
    "logo": "",
-   "job_count": 23,
+   "job_count": 22,
    "status": "ok"
   },
   {
@@ -231,7 +231,7 @@
    "fund": "HVL, SCV I",
    "description": "AI-powered in-home virtual care agent enabling accurate and qualitative elderly care.",
    "logo": "",
-   "job_count": 16,
+   "job_count": 0,
    "status": "ok"
   },
   {
@@ -242,7 +242,7 @@
    "fund": "HVL",
    "description": "Real-time data-driven programmatic user acquisition and DSP retargeting tools that enable LTV-optimized audience targeting.",
    "logo": "",
-   "job_count": 10,
+   "job_count": 9,
    "status": "ok"
   },
   {
@@ -275,7 +275,7 @@
    "fund": "HVL",
    "description": "Property management system streamlining digital processes related to building operations.",
    "logo": "",
-   "job_count": 22,
+   "job_count": 21,
    "status": "ok"
   },
   {
@@ -341,7 +341,7 @@
    "fund": "HVL",
    "description": "AI-based risk and compliance platform for FinTech applications.",
    "logo": "",
-   "job_count": 4,
+   "job_count": 5,
    "status": "ok"
   },
   {
@@ -358,6 +358,62 @@
  ],
  "jobs": [
   {
+   "id": "72378562e1b0",
+   "title": "Senior Backend Software Engineer",
+   "company": "Sedric",
+   "url": "https://www.comeet.com/jobs/sedric/0A.00F/senior-backend-software-engineer/EC.077",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "RnD",
+   "function": "Engineering",
+   "posted": "2026-12-09",
+   "first_seen": "2026-11-17"
+  },
+  {
+   "id": "14c281591e2c",
+   "title": "Product Manager",
+   "company": "Sedric",
+   "url": "https://www.comeet.com/jobs/sedric/0A.00F/product-manager/15.579",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Product",
+   "function": "Product",
+   "posted": "2026-12-09",
+   "first_seen": "2026-11-17"
+  },
+  {
+   "id": "f8b9441e9716",
+   "title": "Deployment Strategist - Compliance (Fintech)",
+   "company": "Sedric",
+   "url": "https://www.comeet.com/jobs/sedric/0A.00F/deployment-strategist---compliance-fintech/B4.57E",
+   "location": "New York",
+   "region": "United States",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Post-sales",
+   "function": "Operations",
+   "posted": "2026-12-09",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "033b1cd36da4",
+   "title": "Account Executive (Regtech, Fintech)",
+   "company": "Sedric",
+   "url": "https://www.comeet.com/jobs/sedric/0A.00F/account-executive-regtech-fintech/27.677",
+   "location": "New York",
+   "region": "United States",
+   "remote": true,
+   "workplace": "Remote",
+   "department": "Sales",
+   "function": "Sales & BD",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "4ebc948f7add",
    "title": "AI Engineering Tech Lead – Hands-on",
    "company": "Sedric",
@@ -368,8 +424,64 @@
    "workplace": "Hybrid",
    "department": "RnD",
    "function": "Engineering",
-   "posted": "2026-12-08",
+   "posted": "2026-12-09",
    "first_seen": "2026-10-28"
+  },
+  {
+   "id": "b8da7fb9247c",
+   "title": "Product Analyst",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/product-analyst/3A.473",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Analytics",
+   "function": "Product",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "090e49ea16d0",
+   "title": "CX Operations Manager",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/cx-operations-manager/14.67A",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "CX",
+   "function": "Customer Success",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "cee9dad4ecac",
+   "title": "Senior Big Data Engineer",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-big-data-engineer/1D.053",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Engineering",
+   "function": "Data & AI",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "2d57286398de",
+   "title": "Senior Unity Engineer",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-unity-engineer/A9.14B",
+   "location": "Poland",
+   "region": "Europe",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "R&D",
+   "function": "Engineering",
+   "posted": "2026-12-08",
+   "first_seen": "2026-11-02"
   },
   {
    "id": "34240aa57806",
@@ -400,34 +512,6 @@
    "first_seen": "2026-11-02"
   },
   {
-   "id": "090e49ea16d0",
-   "title": "CX Operations Manager",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/cx-operations-manager/14.67A",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "CX",
-   "function": "Customer Success",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "id": "cee9dad4ecac",
-   "title": "Senior Big Data Engineer",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-big-data-engineer/1D.053",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Engineering",
-   "function": "Data & AI",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-01"
-  },
-  {
    "id": "3f6b1dc417b0",
    "title": "Machine Learning Engineer",
    "company": "BigaBid",
@@ -440,34 +524,6 @@
    "function": "Data & AI",
    "posted": "2026-12-08",
    "first_seen": "2026-11-19"
-  },
-  {
-   "id": "1b0facb115e0",
-   "title": "Junior User Acquisition Manager",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/junior-user-acquisition-manager/06.A34",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Performance",
-   "function": "Marketing",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "72378562e1b0",
-   "title": "Senior Backend Software Engineer",
-   "company": "Sedric",
-   "url": "https://www.comeet.com/jobs/sedric/0A.00F/senior-backend-software-engineer/EC.077",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "RnD",
-   "function": "Engineering",
-   "posted": "2026-12-07",
-   "first_seen": "2026-11-17"
   },
   {
    "id": "0731e4639a0e",
@@ -652,34 +708,6 @@
    "first_seen": "2026-11-02"
   },
   {
-   "id": "2d57286398de",
-   "title": "Senior Unity Engineer",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-unity-engineer/A9.14B",
-   "location": "Poland",
-   "region": "Europe",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "R&D",
-   "function": "Engineering",
-   "posted": "2026-12-05",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "f38c81ba6d75",
-   "title": "Business Analyst",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/3A.473",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Analytics",
-   "function": "Data & AI",
-   "posted": "2026-12-05",
-   "first_seen": "2026-11-02"
-  },
-  {
    "id": "b2b29c1e77fd",
    "title": "Data Engineer",
    "company": "HAAT Delivery",
@@ -736,20 +764,6 @@
    "first_seen": "2026-12-04"
   },
   {
-   "id": "f8b9441e9716",
-   "title": "Deployment Strategist - Compliance (Fintech)",
-   "company": "Sedric",
-   "url": "https://www.comeet.com/jobs/sedric/0A.00F/deployment-strategist---compliance-fintech/B4.57E",
-   "location": "New York",
-   "region": "United States",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Post-sales",
-   "function": "Operations",
-   "posted": "2026-12-03",
-   "first_seen": "2026-11-20"
-  },
-  {
    "id": "e685781982a6",
    "title": "Software Team Lead (Payments & Fraud)",
    "company": "Papaya",
@@ -762,48 +776,6 @@
    "function": "Engineering",
    "posted": "2026-12-03",
    "first_seen": "2026-11-02"
-  },
-  {
-   "id": "971903a91a60",
-   "title": "Senior Platform Engineer",
-   "company": "Sensi AI",
-   "url": "https://www.comeet.com/jobs/sensi/E7.00F/senior-platform-engineer/5C.B6A",
-   "location": "Tel Aviv, Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "R&D",
-   "function": "Engineering",
-   "posted": "2026-12-02",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "id": "7d5a024b8bb6",
-   "title": "Head of Platform",
-   "company": "Sensi AI",
-   "url": "https://www.comeet.com/jobs/sensi/E7.00F/head-of-platform/E4.47A",
-   "location": "Tel Aviv, Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "R&D",
-   "function": "Engineering",
-   "posted": "2026-12-02",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "id": "ab546c43390c",
-   "title": "Enterprise Business Development Representative",
-   "company": "Sensi AI",
-   "url": "https://www.comeet.com/jobs/sensi/E7.00F/enterprise-business-development-representative/56.47D",
-   "location": "Austin TX",
-   "region": "United States",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Sales",
-   "function": "Sales & BD",
-   "posted": "2026-12-02",
-   "first_seen": "2026-11-17"
   },
   {
    "id": "7ca0d9cfeec4",
@@ -846,20 +818,6 @@
    "function": "Customer Success",
    "posted": "2026-12-02",
    "first_seen": "2026-11-02"
-  },
-  {
-   "id": "b87e362986c0",
-   "title": "Product Lead",
-   "company": "Sensi AI",
-   "url": "https://www.comeet.com/jobs/sensi/E7.00F/product-lead/CD.476",
-   "location": "Austin TX",
-   "region": "United States",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Product Management",
-   "function": "Product",
-   "posted": "2026-12-01",
-   "first_seen": "2026-11-06"
   },
   {
    "id": "13b444036db6",
@@ -942,20 +900,6 @@
    "workplace": "",
    "department": "Information System (IS)",
    "function": "Data & AI",
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "b941b814c72a",
-   "title": "Senior Manager Program Management",
-   "company": "Daisy",
-   "url": "https://www.joindaisy.com/careers/a974deb6-3997-4f4a-a23a-e3c6fdd7875e",
-   "location": "New York City",
-   "region": "United States",
-   "remote": false,
-   "workplace": "",
-   "department": "",
-   "function": "Operations",
    "posted": "2026-12-01",
    "first_seen": "2026-12-01"
   },
@@ -1072,76 +1016,6 @@
    "first_seen": "2026-11-30"
   },
   {
-   "id": "e4c861b3b3c1",
-   "title": "Project Coordinator",
-   "company": "Sensi AI",
-   "url": "https://www.comeet.com/jobs/sensi/E7.00F/project-coordinator/A9.37E",
-   "location": "Austin TX",
-   "region": "United States",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Operations",
-   "function": "Operations",
-   "posted": "2026-11-28",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "id": "a69333499be5",
-   "title": "Senior Data Scientist",
-   "company": "Sensi AI",
-   "url": "https://www.comeet.com/jobs/sensi/E7.00F/senior-data-scientist/26.47D",
-   "location": "Tel Aviv, Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "R&D",
-   "function": "Data & AI",
-   "posted": "2026-11-26",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "id": "469014a77be9",
-   "title": "Customer Success Manager",
-   "company": "Sensi AI",
-   "url": "https://www.comeet.com/jobs/sensi/E7.00F/customer-success-manager/29.066",
-   "location": "Remote - US",
-   "region": "United States",
-   "remote": true,
-   "workplace": "Remote",
-   "department": "Customer Success",
-   "function": "Customer Success",
-   "posted": "2026-11-26",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "id": "bea9bee3b803",
-   "title": "Senior Product Designer",
-   "company": "Sensi AI",
-   "url": "https://www.comeet.com/jobs/sensi/E7.00F/senior-product-designer/C0.37E",
-   "location": "Tel Aviv, Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "R&D",
-   "function": "Design",
-   "posted": "2026-11-25",
-   "first_seen": "2026-11-08"
-  },
-  {
-   "id": "65693c687bc6",
-   "title": "Implementation Manager (Mid West)",
-   "company": "Sensi AI",
-   "url": "https://www.comeet.com/jobs/sensi/E7.00F/implementation-manager-mid-west/20.170",
-   "location": "Remote",
-   "region": "",
-   "remote": true,
-   "workplace": "Remote",
-   "department": "Operations",
-   "function": "Customer Success",
-   "posted": "2026-11-25",
-   "first_seen": "2026-10-28"
-  },
-  {
    "id": "6b77974542a5",
    "title": "Sales Executive - Jerusalem",
    "company": "HAAT Delivery",
@@ -1184,20 +1058,6 @@
    "first_seen": "2026-11-25"
   },
   {
-   "id": "ff86ab0af8dd",
-   "title": "Business Development Representative",
-   "company": "Sensi AI",
-   "url": "https://www.comeet.com/jobs/sensi/E7.00F/business-development-representative/95.57D",
-   "location": "Austin TX",
-   "region": "United States",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Sales",
-   "function": "Sales & BD",
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-17"
-  },
-  {
    "id": "46d08892b548",
    "title": "Customer Success Manager",
    "company": "Matia",
@@ -1210,76 +1070,6 @@
    "function": "Customer Success",
    "posted": "2026-11-24",
    "first_seen": "2026-12-01"
-  },
-  {
-   "id": "0218da78aa2d",
-   "title": "Strategic Account Executive",
-   "company": "Sensi AI",
-   "url": "https://www.comeet.com/jobs/sensi/E7.00F/strategic-account-executive/37.76C",
-   "location": "Remote - US",
-   "region": "United States",
-   "remote": true,
-   "workplace": "Remote",
-   "department": "Sales",
-   "function": "Sales & BD",
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-06"
-  },
-  {
-   "id": "2dd92e5b20fc",
-   "title": "Senior Account Executive",
-   "company": "Sensi AI",
-   "url": "https://www.comeet.com/jobs/sensi/E7.00F/senior-account-executive/FB.A66",
-   "location": "Austin TX",
-   "region": "United States",
-   "remote": true,
-   "workplace": "Remote",
-   "department": "Sales",
-   "function": "Sales & BD",
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "dcd24eb3ffa4",
-   "title": "Prompt Engineer / Conversational Designer",
-   "company": "Sensi AI",
-   "url": "https://www.comeet.com/jobs/sensi/E7.00F/prompt-engineer--conversational-designer/07.D68",
-   "location": "Austin TX",
-   "region": "United States",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Product Management",
-   "function": "Data & AI",
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "254220f31326",
-   "title": "Executive Assistant",
-   "company": "Sensi AI",
-   "url": "https://www.comeet.com/jobs/sensi/E7.00F/executive-assistant/82.377",
-   "location": "Austin TX",
-   "region": "United States",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "People",
-   "function": "Operations",
-   "posted": "2026-11-23",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "id": "14c281591e2c",
-   "title": "Product Manager",
-   "company": "Sedric",
-   "url": "https://www.comeet.com/jobs/sedric/0A.00F/product-manager/15.579",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Product",
-   "function": "Product",
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-17"
   },
   {
    "id": "1ac5e87272b3",
@@ -1392,20 +1182,6 @@
    "function": "Sales & BD",
    "posted": "2026-11-19",
    "first_seen": "2026-11-09"
-  },
-  {
-   "id": "f985fc254473",
-   "title": "Senior Software Engineer",
-   "company": "Sensi AI",
-   "url": "https://www.comeet.com/jobs/sensi/E7.00F/senior-software-engineer/49.764",
-   "location": "Tel Aviv, Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "R&D",
-   "function": "Engineering",
-   "posted": "2026-11-18",
-   "first_seen": "2026-10-28"
   },
   {
    "id": "4f1664502504",
@@ -1618,20 +1394,6 @@
    "first_seen": "2026-11-16"
   },
   {
-   "id": "d3316c4fe9b6",
-   "title": "Administrative Coordinator",
-   "company": "HAAT Delivery",
-   "url": "https://careers.haat.delivery/job?jobID=227",
-   "location": "North / Center District, Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "",
-   "department": "People and Culture (HR)",
-   "function": "Operations",
-   "posted": "2026-11-16",
-   "first_seen": "2026-11-16"
-  },
-  {
    "id": "5640f9399d7a",
    "title": "Data Science Lead",
    "company": "Opmed AI",
@@ -1644,20 +1406,6 @@
    "function": "Data & AI",
    "posted": "2026-11-10",
    "first_seen": "2026-11-10"
-  },
-  {
-   "id": "9ddaaf8d0591",
-   "title": "Senior Product Designer",
-   "company": "Sensi AI",
-   "url": "https://www.comeet.com/jobs/sensi/E7.00F/senior-product-designer/7E.47F",
-   "location": "Austin TX",
-   "region": "United States",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Design and User Experience",
-   "function": "Design",
-   "posted": "2026-11-08",
-   "first_seen": "2026-11-08"
   },
   {
    "id": "f6dfea1cde16",
@@ -2080,8 +1828,8 @@
    "first_seen": "2026-10-28"
   },
   {
-   "id": "5503b783dd90",
-   "title": "Head of Product, AI Therapy",
+   "id": "942a36c74204",
+   "title": "Head of AI Product",
    "company": "Our Ritual",
    "url": "https://jobs.ashbyhq.com/OurRitual/5ce0add4-9fa0-42aa-a91b-de5667265c53",
    "location": "Tel Aviv",
@@ -2091,7 +1839,7 @@
    "department": "Product",
    "function": "Product",
    "posted": "2026-03-19",
-   "first_seen": "2026-11-07"
+   "first_seen": "2026-12-09"
   },
   {
    "id": "0ca128c296c3",
