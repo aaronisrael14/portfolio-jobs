@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-10T18:22:49+00:00",
+ "updated_at": "2026-12-11T19:42:17+00:00",
  "baseline": "2026-11-02",
- "job_count": 109,
+ "job_count": 111,
  "companies": [
   {
    "name": "Able",
@@ -275,7 +275,7 @@
    "fund": "HVL",
    "description": "Property management system streamlining digital processes related to building operations.",
    "logo": "",
-   "job_count": 21,
+   "job_count": 23,
    "status": "ok"
   },
   {
@@ -358,6 +358,76 @@
  ],
  "jobs": [
   {
+   "id": "e2f2a09988af",
+   "title": "VP Product",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/vp-product/4C.F6D",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Product",
+   "function": "Product",
+   "posted": "2026-12-11",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "1080d620f531",
+   "title": "Director of Sales",
+   "company": "Opmed AI",
+   "url": "https://www.opmed.ai/careers/director-of-sales---northeast-3",
+   "location": "USA, East Coast",
+   "region": "United States",
+   "remote": true,
+   "workplace": "Remote",
+   "department": "",
+   "function": "Sales & BD",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "71086b4c8bb3",
+   "title": "Capital Projects Advisor",
+   "company": "Daisy",
+   "url": "https://www.joindaisy.com/careers/7467e7bf-1c67-44c9-a778-7659f97f7bf6",
+   "location": "New York City",
+   "region": "United States",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Operations",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "a0e9b88ed749",
+   "title": "Associate Property Manager",
+   "company": "Daisy",
+   "url": "https://www.joindaisy.com/careers/bf530e1c-4598-4354-806c-664f1da349ac",
+   "location": "New York City",
+   "region": "United States",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Operations",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "d4e1ffb263ae",
+   "title": "Senior Account Manager",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-account-manager/DD.277",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Growth",
+   "function": "Sales & BD",
+   "posted": "2026-12-11",
+   "first_seen": "2026-11-02"
+  },
+  {
    "id": "033b1cd36da4",
    "title": "Account Executive (Regtech, Fintech)",
    "company": "Sedric",
@@ -410,20 +480,6 @@
    "workplace": "Hybrid",
    "department": "Performance",
    "function": "Marketing",
-   "posted": "2026-12-10",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "d4e1ffb263ae",
-   "title": "Senior Account Manager",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-account-manager/DD.277",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Growth",
-   "function": "Sales & BD",
    "posted": "2026-12-10",
    "first_seen": "2026-11-02"
   },
@@ -1114,20 +1170,6 @@
    "first_seen": "2026-11-22"
   },
   {
-   "id": "e2f2a09988af",
-   "title": "VP Product",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/vp-product/4C.F6D",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Product",
-   "function": "Product",
-   "posted": "2026-11-19",
-   "first_seen": "2026-11-02"
-  },
-  {
    "id": "90ae0bd840c7",
    "title": "Group Lead of Core and Integrations",
    "company": "BigaBid",
@@ -1414,8 +1456,8 @@
    "url": "https://www.opmed.ai/careers/forward-deployed-engineer",
    "location": "USA, East Coast",
    "region": "United States",
-   "remote": true,
-   "workplace": "Remote",
+   "remote": false,
+   "workplace": "Hybrid",
    "department": "",
    "function": "Engineering",
    "posted": "2026-11-06",
@@ -1448,20 +1490,6 @@
    "function": "Operations",
    "posted": "2026-11-04",
    "first_seen": "2026-11-04"
-  },
-  {
-   "id": "d67caf0a2525",
-   "title": "Director of Sales",
-   "company": "Opmed AI",
-   "url": "https://www.opmed.ai/careers/director-of-sales---northeast-3",
-   "location": "USA",
-   "region": "United States",
-   "remote": true,
-   "workplace": "Remote",
-   "department": "",
-   "function": "Sales & BD",
-   "posted": "2026-11-02",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "61ff00a3a8c8",
