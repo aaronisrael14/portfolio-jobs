@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T19:42:17+00:00",
+ "updated_at": "2026-12-12T18:22:30+00:00",
  "baseline": "2026-11-02",
  "job_count": 111,
  "companies": [
@@ -358,6 +358,20 @@
  ],
  "jobs": [
   {
+   "id": "d4e1ffb263ae",
+   "title": "Senior Account Manager",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-account-manager/DD.277",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Growth",
+   "function": "Sales & BD",
+   "posted": "2026-12-12",
+   "first_seen": "2026-11-02"
+  },
+  {
    "id": "e2f2a09988af",
    "title": "VP Product",
    "company": "Papaya",
@@ -412,20 +426,6 @@
    "function": "Operations",
    "posted": "2026-12-11",
    "first_seen": "2026-12-11"
-  },
-  {
-   "id": "d4e1ffb263ae",
-   "title": "Senior Account Manager",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-account-manager/DD.277",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Growth",
-   "function": "Sales & BD",
-   "posted": "2026-12-11",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "033b1cd36da4",
