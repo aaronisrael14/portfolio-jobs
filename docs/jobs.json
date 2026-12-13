@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-12T18:22:30+00:00",
+ "updated_at": "2026-12-13T17:52:27+00:00",
  "baseline": "2026-11-02",
- "job_count": 111,
+ "job_count": 110,
  "companies": [
   {
    "name": "Able",
@@ -242,7 +242,7 @@
    "fund": "HVL",
    "description": "Real-time data-driven programmatic user acquisition and DSP retargeting tools that enable LTV-optimized audience targeting.",
    "logo": "",
-   "job_count": 9,
+   "job_count": 8,
    "status": "ok"
   },
   {
@@ -358,6 +358,48 @@
  ],
  "jobs": [
   {
+   "id": "f8b9441e9716",
+   "title": "Deployment Strategist - Compliance (Fintech)",
+   "company": "Sedric",
+   "url": "https://www.comeet.com/jobs/sedric/0A.00F/deployment-strategist---compliance-fintech/B4.57E",
+   "location": "New York",
+   "region": "United States",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Post-sales",
+   "function": "Operations",
+   "posted": "2026-12-13",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "c66369f9702e",
+   "title": "Technical Product Manager",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/technical-product-manager/28.671",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Product",
+   "function": "Product",
+   "posted": "2026-12-13",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "c86b6612c369",
+   "title": "Senior UI/UX Expert",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-uiux-expert/DD.570",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Art",
+   "function": "Design",
+   "posted": "2026-12-13",
+   "first_seen": "2026-11-29"
+  },
+  {
    "id": "d4e1ffb263ae",
    "title": "Senior Account Manager",
    "company": "BigaBid",
@@ -368,7 +410,7 @@
    "workplace": "Hybrid",
    "department": "Growth",
    "function": "Sales & BD",
-   "posted": "2026-12-12",
+   "posted": "2026-12-13",
    "first_seen": "2026-11-02"
   },
   {
@@ -442,34 +484,6 @@
    "first_seen": "2026-12-09"
   },
   {
-   "id": "c66369f9702e",
-   "title": "Technical Product Manager",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/technical-product-manager/28.671",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Product",
-   "function": "Product",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "c86b6612c369",
-   "title": "Senior UI/UX Expert",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-uiux-expert/DD.570",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Art",
-   "function": "Design",
-   "posted": "2026-12-10",
-   "first_seen": "2026-11-29"
-  },
-  {
    "id": "f0421ec230e3",
    "title": "Senior User Acquisition Manager",
    "company": "BigaBid",
@@ -510,20 +524,6 @@
    "function": "Product",
    "posted": "2026-12-09",
    "first_seen": "2026-11-17"
-  },
-  {
-   "id": "f8b9441e9716",
-   "title": "Deployment Strategist - Compliance (Fintech)",
-   "company": "Sedric",
-   "url": "https://www.comeet.com/jobs/sedric/0A.00F/deployment-strategist---compliance-fintech/B4.57E",
-   "location": "New York",
-   "region": "United States",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Post-sales",
-   "function": "Operations",
-   "posted": "2026-12-09",
-   "first_seen": "2026-11-20"
   },
   {
    "id": "4ebc948f7add",
@@ -1168,20 +1168,6 @@
    "function": "Operations",
    "posted": "2026-11-22",
    "first_seen": "2026-11-22"
-  },
-  {
-   "id": "90ae0bd840c7",
-   "title": "Group Lead of Core and Integrations",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/group-lead-of-core-and-integrations/DF.F3A",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Engineering",
-   "function": "Engineering",
-   "posted": "2026-11-19",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "086167f2cd96",
@@ -1870,8 +1856,8 @@
    "first_seen": "2026-12-09"
   },
   {
-   "id": "0ca128c296c3",
-   "title": "Generative AI Engineer",
+   "id": "40e393e22cbf",
+   "title": "Lead AI Engineer",
    "company": "Our Ritual",
    "url": "https://jobs.ashbyhq.com/OurRitual/6dac5d6b-7432-4fed-b0bf-98cae56d3c10",
    "location": "Tel Aviv",
@@ -1881,7 +1867,7 @@
    "department": "R&D",
    "function": "Engineering",
    "posted": "2026-03-18",
-   "first_seen": "2026-11-07"
+   "first_seen": "2026-12-13"
   },
   {
    "id": "2067e722ed26",
