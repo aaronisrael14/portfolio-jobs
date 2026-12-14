@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-14T08:25:01+00:00",
+ "updated_at": "2026-12-14T12:22:24+00:00",
  "baseline": "2026-11-02",
- "job_count": 127,
+ "job_count": 125,
  "companies": [
   {
    "name": "Able",
@@ -92,9 +92,9 @@
    "status": "none"
   },
   {
-   "name": "Carbon Blue",
-   "website": "https://carbonblue.cc/",
-   "careers_url": "https://carbonblue.cc/",
+   "name": "Aratta",
+   "website": "https://arattaminerals.com/",
+   "careers_url": "https://arattaminerals.com/",
    "sector": "Climate Tech",
    "fund": "SCV I",
    "description": "Reclaiming lime from slag for circular use in steel purification, reducing emissions and lime consumption.",
@@ -247,8 +247,8 @@
   },
   {
    "name": "Botika",
-   "website": "https://botika.io/",
-   "careers_url": "https://botika.io/",
+   "website": "https://botika.com/",
+   "careers_url": "https://botika.com/",
    "sector": "AI/ML",
    "fund": "HVL",
    "description": "Leveraging state-of-the-art synthetic media to power the fashion industry's visual content creation and optimization.",
@@ -319,7 +319,7 @@
    "fund": "HVL",
    "description": "Mobile gaming platform turning popular games into skills-based, real money tournaments.",
    "logo": "",
-   "job_count": 14,
+   "job_count": 13,
    "status": "ok"
   },
   {
@@ -341,7 +341,7 @@
    "fund": "HVL",
    "description": "AI-based risk and compliance platform for FinTech applications.",
    "logo": "",
-   "job_count": 5,
+   "job_count": 4,
    "status": "ok"
   },
   {
@@ -372,6 +372,62 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "adc3cf74e2e9",
+   "title": "QA Automation Team Lead",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/qa-automation-team-lead/8C.47C",
+   "location": "Poland",
+   "region": "Europe",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "R&D",
+   "function": "Engineering",
+   "posted": "2026-12-14",
+   "first_seen": "2026-11-05"
+  },
+  {
+   "id": "7ca0d9cfeec4",
+   "title": "Privacy & Compliance Counsel",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/privacy--compliance-counsel/5D.47D",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "Legal",
+   "function": "Finance & Legal",
+   "posted": "2026-12-14",
+   "first_seen": "2026-11-06"
+  },
+  {
+   "id": "1e0c102bdb8a",
+   "title": "Director of Performance",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/director-of-performance/91.371",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Marketing",
+   "function": "Marketing",
+   "posted": "2026-12-14",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "7a89657160d8",
+   "title": "Customer Support Agent (Native-Level English)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/customer-support-agent-native-level-english/D4.474",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "CX",
+   "function": "Customer Success",
+   "posted": "2026-12-14",
+   "first_seen": "2026-11-02"
+  },
+  {
    "id": "d4e1ffb263ae",
    "title": "Senior Account Manager",
    "company": "BigaBid",
@@ -398,34 +454,6 @@
    "function": "Operations",
    "posted": "2026-12-13",
    "first_seen": "2026-11-20"
-  },
-  {
-   "id": "c86b6612c369",
-   "title": "Senior UI/UX Expert",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-uiux-expert/DD.570",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Art",
-   "function": "Design",
-   "posted": "2026-12-13",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "id": "1e0c102bdb8a",
-   "title": "Director of Performance",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/director-of-performance/91.371",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Marketing",
-   "function": "Marketing",
-   "posted": "2026-12-13",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "e2f2a09988af",
@@ -482,20 +510,6 @@
    "function": "Operations",
    "posted": "2026-12-11",
    "first_seen": "2026-12-11"
-  },
-  {
-   "id": "033b1cd36da4",
-   "title": "Account Executive (Regtech, Fintech)",
-   "company": "Sedric",
-   "url": "https://www.comeet.com/jobs/sedric/0A.00F/account-executive-regtech-fintech/27.677",
-   "location": "New York",
-   "region": "United States",
-   "remote": true,
-   "workplace": "Remote",
-   "department": "Sales",
-   "function": "Sales & BD",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-09"
   },
   {
    "id": "f0421ec230e3",
@@ -594,20 +608,6 @@
    "function": "Product",
    "posted": "2026-12-09",
    "first_seen": "2026-12-09"
-  },
-  {
-   "id": "7a89657160d8",
-   "title": "Customer Support Agent (Native-Level English)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/customer-support-agent-native-level-english/D4.474",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "CX",
-   "function": "Customer Success",
-   "posted": "2026-12-09",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "cee9dad4ecac",
@@ -876,20 +876,6 @@
    "first_seen": "2026-11-26"
   },
   {
-   "id": "adc3cf74e2e9",
-   "title": "QA Automation Team Lead",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/qa-automation-team-lead/8C.47C",
-   "location": "Poland",
-   "region": "Europe",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "R&D",
-   "function": "Engineering",
-   "posted": "2026-12-07",
-   "first_seen": "2026-11-05"
-  },
-  {
    "id": "151ed13ad512",
    "title": "Technical Support Engineer",
    "company": "Matia",
@@ -1070,20 +1056,6 @@
    "function": "Engineering",
    "posted": "2026-12-03",
    "first_seen": "2026-11-02"
-  },
-  {
-   "id": "7ca0d9cfeec4",
-   "title": "Privacy & Compliance Counsel",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/privacy--compliance-counsel/5D.47D",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "Legal",
-   "function": "Finance & Legal",
-   "posted": "2026-12-02",
-   "first_seen": "2026-11-06"
   },
   {
    "id": "e30b3b486a44",
