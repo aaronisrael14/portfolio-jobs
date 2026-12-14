@@ -74,8 +74,9 @@ companies:
     description: AI-native intelligence layer for sensitive enterprise data control.
     careers: {type: none}
 
-  - name: Carbon Blue
-    website: https://carbonblue.cc/
+  - name: Aratta
+    website: https://arattaminerals.com/
+    # Formerly Carbon Blue; carbonblue.cc redirects here since Dec 2026.
     sector: Climate Tech
     fund: SCV I
     description: Reclaiming lime from slag for circular use in steel purification, reducing emissions and lime consumption.
@@ -179,7 +180,7 @@ companies:
     careers: {type: comeet, slug: bigabid, uid: A4.003, location_aliases: {Bigabid: Israel}}
 
   - name: Botika
-    website: https://botika.io/
+    website: https://botika.com/
     sector: AI/ML
     fund: HVL
     description: Leveraging state-of-the-art synthetic media to power the fashion industry's visual content creation and optimization.
