@@ -166,7 +166,8 @@ companies:
     sector: Health Tech
     fund: HVL, SCV I
     description: AI-powered in-home virtual care agent enabling accurate and qualitative elderly care.
-    careers: {type: comeet, slug: sensi, uid: E7.00F}
+    # Moved from Comeet (now empty) to Ashby in Dec 2026; sensi.ai/careers embeds this board.
+    careers: {type: ashby, slug: sensi-ai}
 
   # ---- HVL ----
   - name: BigaBid
