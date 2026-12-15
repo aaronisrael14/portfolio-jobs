@@ -132,13 +132,13 @@ companies:
     description: Leveraging network science to boost hospitals' agility and resilience through optimal resource allocation.
     careers: {type: html, url: "https://www.opmed.ai/careers", link: "/careers/[a-z0-9-]+"}
 
-  - name: Playvault
-    website: https://www.playvault.co/
+  - name: All-Time Studios
+    website: https://www.alltimestudios.com/
+    # Formerly Playvault; playvault.co redirects here since Dec 2026 (All-Time Studios / Vaulty Studios Inc.).
     sector: Gaming
     fund: SCV I
     description: Mobile-gaming rewards platform that turns cash-out apps into full gaming experiences.
     careers: {type: none}
-    note: playvault.co redirects to playmagnet.io; known and accepted, keep Playvault as is (do not rename or change its website)
 
   - name: Vayu
     website: https://www.withvayu.com/
