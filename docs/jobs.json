@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-15T10:06:13+00:00",
+ "updated_at": "2026-12-15T23:15:36+00:00",
  "baseline": "2026-11-02",
- "job_count": 116,
+ "job_count": 123,
  "companies": [
   {
    "name": "Able",
@@ -132,7 +132,7 @@
    "fund": "SCV I",
    "description": "End-to-end food delivery platform that democratizes delivery in infrastructure-less areas.",
    "logo": "",
-   "job_count": 12,
+   "job_count": 19,
    "status": "ok"
   },
   {
@@ -231,7 +231,7 @@
    "fund": "HVL, SCV I",
    "description": "AI-powered in-home virtual care agent enabling accurate and qualitative elderly care.",
    "logo": "",
-   "job_count": 18,
+   "job_count": 17,
    "status": "ok"
   },
   {
@@ -308,7 +308,7 @@
    "fund": "HVL",
    "description": "Holistic digital platform redesigning couples' therapy for the modern world.",
    "logo": "",
-   "job_count": 2,
+   "job_count": 3,
    "status": "ok"
   },
   {
@@ -358,6 +358,20 @@
  ],
  "jobs": [
   {
+   "id": "e2f2a09988af",
+   "title": "VP Product",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/vp-product/4C.F6D",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Product",
+   "function": "Product",
+   "posted": "2026-12-15",
+   "first_seen": "2026-11-02"
+  },
+  {
    "id": "0731e4639a0e",
    "title": "UI/UX Lead",
    "company": "Papaya",
@@ -398,6 +412,146 @@
    "function": "Product",
    "posted": "2026-12-15",
    "first_seen": "2026-12-09"
+  },
+  {
+   "id": "27e0eaec7bf2",
+   "title": "Business Analyst",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/F8.67F",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "Analytics",
+   "function": "Data & AI",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "b8597c3eaec5",
+   "title": "Lead Research Scientist, Human Behavior",
+   "company": "Our Ritual",
+   "url": "https://jobs.ashbyhq.com/OurRitual/f47edcaf-f85c-4f4a-8145-ef731d320934",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "R&D",
+   "function": "Data & AI",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "1018a16779da",
+   "title": "Business Operations Associate",
+   "company": "Matia",
+   "url": "https://jobs.ashbyhq.com/matia/b557189c-2da3-4544-8f95-5c355d561a5c",
+   "location": "Miami",
+   "region": "United States",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Operations",
+   "function": "Operations",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "d548441aedbb",
+   "title": "Sales Executive",
+   "company": "HAAT Delivery",
+   "url": "https://careers.haat.delivery/job?jobID=217",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "Commercial",
+   "function": "Sales & BD",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "98c7e0a18a33",
+   "title": "Sales Executive",
+   "company": "HAAT Delivery",
+   "url": "https://careers.haat.delivery/job?jobID=215",
+   "location": "Hasharon region, Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "Commercial",
+   "function": "Sales & BD",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "b5b1183b9f73",
+   "title": "Real Time Operations Agent",
+   "company": "HAAT Delivery",
+   "url": "https://careers.haat.delivery/job?jobID=189",
+   "location": "Haifa / Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "Operations (OPS)",
+   "function": "Operations",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "c94cd155965c",
+   "title": "Operations Coordinator",
+   "company": "HAAT Delivery",
+   "url": "https://careers.haat.delivery/job?jobID=188",
+   "location": "North / Center District, Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "Strategy and Expansion",
+   "function": "Operations",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "977863b42b06",
+   "title": "Kotlin/Android Engineer",
+   "company": "HAAT Delivery",
+   "url": "https://careers.haat.delivery/job?jobID=269",
+   "location": "Surat / Ahmedabad / Gurgaon",
+   "region": "Asia-Pacific",
+   "remote": false,
+   "workplace": "",
+   "department": "Research and Development",
+   "function": "Engineering",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "a4e1b709800d",
+   "title": "Key Account Manager",
+   "company": "HAAT Delivery",
+   "url": "https://careers.haat.delivery/job?jobID=221",
+   "location": "North / Center District, Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "Commercial",
+   "function": "Sales & BD",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "6203f25b98de",
+   "title": "Customer Service Representative",
+   "company": "HAAT Delivery",
+   "url": "https://careers.haat.delivery/job?jobID=163",
+   "location": "Umm al-Fahm / Haifa",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "Customer Service",
+   "function": "Other",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "d4e1ffb263ae",
@@ -456,20 +610,6 @@
    "first_seen": "2026-11-06"
   },
   {
-   "id": "1e0c102bdb8a",
-   "title": "Director of Performance",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/director-of-performance/91.371",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Marketing",
-   "function": "Marketing",
-   "posted": "2026-12-14",
-   "first_seen": "2026-11-02"
-  },
-  {
    "id": "7a89657160d8",
    "title": "Customer Support Agent (Native-Level English)",
    "company": "Papaya",
@@ -496,20 +636,6 @@
    "function": "Operations",
    "posted": "2026-12-13",
    "first_seen": "2026-11-20"
-  },
-  {
-   "id": "e2f2a09988af",
-   "title": "VP Product",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/vp-product/4C.F6D",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Product",
-   "function": "Product",
-   "posted": "2026-12-11",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "1080d620f531",
@@ -1352,20 +1478,6 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "1ac5e87272b3",
-   "title": "Revenue Operations",
-   "company": "Matia",
-   "url": "https://jobs.ashbyhq.com/matia/1b579e8a-0eb6-4c15-90d3-851786caac65",
-   "location": "Remote (USA)",
-   "region": "United States",
-   "remote": true,
-   "workplace": "Remote",
-   "department": "GTM",
-   "function": "Operations",
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-23"
-  },
-  {
    "id": "031f82a477a7",
    "title": "Business Operations Associate",
    "company": "Daisy",
@@ -1378,20 +1490,6 @@
    "function": "Operations",
    "posted": "2026-11-22",
    "first_seen": "2026-11-22"
-  },
-  {
-   "id": "dc55e1cb50a4",
-   "title": "Events Manager",
-   "company": "Sensi AI",
-   "url": "https://jobs.ashbyhq.com/sensi-ai/763c2909-0c10-44c7-8f7d-5f2d4f548f43",
-   "location": "Austin",
-   "region": "United States",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "General and Administrative",
-   "function": "Marketing",
-   "posted": "2026-11-19",
-   "first_seen": "2026-12-14"
   },
   {
    "id": "086167f2cd96",
