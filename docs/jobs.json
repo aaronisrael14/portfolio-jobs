@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-16T14:29:00+00:00",
+ "updated_at": "2026-12-17T09:57:11+00:00",
  "baseline": "2026-11-02",
- "job_count": 119,
+ "job_count": 125,
  "companies": [
   {
    "name": "Able",
@@ -132,7 +132,7 @@
    "fund": "SCV I",
    "description": "End-to-end food delivery platform that democratizes delivery in infrastructure-less areas.",
    "logo": "",
-   "job_count": 19,
+   "job_count": 20,
    "status": "ok"
   },
   {
@@ -154,7 +154,7 @@
    "fund": "SCV I",
    "description": "Automating data pipelines from data ingestion to model deployment, ensuring efficient and scalable data operations.",
    "logo": "",
-   "job_count": 8,
+   "job_count": 11,
    "status": "ok"
   },
   {
@@ -198,7 +198,7 @@
    "fund": "SCV I",
    "description": "Usage-based billing and modern AR platform helping SaaS businesses approach complex pricing and subscription models.",
    "logo": "",
-   "job_count": 0,
+   "job_count": 4,
    "status": "ok"
   },
   {
@@ -231,7 +231,7 @@
    "fund": "HVL, SCV I",
    "description": "AI-powered in-home virtual care agent enabling accurate and qualitative elderly care.",
    "logo": "",
-   "job_count": 17,
+   "job_count": 16,
    "status": "ok"
   },
   {
@@ -319,7 +319,7 @@
    "fund": "HVL",
    "description": "Mobile gaming platform turning popular games into skills-based, real money tournaments.",
    "logo": "",
-   "job_count": 14,
+   "job_count": 13,
    "status": "ok"
   },
   {
@@ -358,6 +358,146 @@
  ],
  "jobs": [
   {
+   "id": "53c2ae2ff352",
+   "title": "Senior Fullstack Developer",
+   "company": "Vayu",
+   "url": "https://withvayu.com/job/senior-fullstack-developer/",
+   "location": "Tel Aviv, Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Engineering",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "17ea2c1426ea",
+   "title": "Sales Development Representative",
+   "company": "Vayu",
+   "url": "https://withvayu.com/job/sales-development-representative/",
+   "location": "Tel Aviv, Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Sales & BD",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "dbd3c0f3abcf",
+   "title": "R&D Team Lead",
+   "company": "Vayu",
+   "url": "https://withvayu.com/job/rd-team-lead/",
+   "location": "Tel Aviv, Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Engineering",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "bb8c284c1923",
+   "title": "Customer Success & Support Specialist",
+   "company": "Vayu",
+   "url": "https://withvayu.com/job/support-specialist/",
+   "location": "Remote - EST",
+   "region": "United States",
+   "remote": true,
+   "workplace": "",
+   "department": "",
+   "function": "Customer Success",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "e685781982a6",
+   "title": "Software Team Lead (Payments & Fraud)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/software-team-lead-payments--fraud/F4.477",
+   "location": "Poland",
+   "region": "Europe",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "R&D",
+   "function": "Engineering",
+   "posted": "2026-12-17",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "610fb2149d4d",
+   "title": "Senior Product Manager",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-product-manager/8D.675",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "Product",
+   "function": "Product",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "adc3cf74e2e9",
+   "title": "QA Automation Team Lead",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/qa-automation-team-lead/8C.47C",
+   "location": "Poland",
+   "region": "Europe",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "R&D",
+   "function": "Engineering",
+   "posted": "2026-12-17",
+   "first_seen": "2026-11-05"
+  },
+  {
+   "id": "7a89657160d8",
+   "title": "Customer Support Agent (Native-Level English)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/customer-support-agent-native-level-english/D4.474",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "CX",
+   "function": "Customer Success",
+   "posted": "2026-12-17",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "88984fc71d15",
+   "title": "Forward Deployed Engineer",
+   "company": "Opmed AI",
+   "url": "https://www.opmed.ai/careers/forward-deployed-engineer",
+   "location": "USA",
+   "region": "United States",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "",
+   "function": "Engineering",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "01288466fc1d",
+   "title": "Product Manager - Consumer App",
+   "company": "HAAT Delivery",
+   "url": "https://careers.haat.delivery/job?jobID=270",
+   "location": "North / Center District, Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "Product",
+   "function": "Product",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-17"
+  },
+  {
    "id": "e2f2a09988af",
    "title": "VP Product",
    "company": "Papaya",
@@ -370,20 +510,6 @@
    "function": "Product",
    "posted": "2026-12-16",
    "first_seen": "2026-11-02"
-  },
-  {
-   "id": "0731e4639a0e",
-   "title": "UI/UX Lead",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/uiux-lead/CD.578",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Art",
-   "function": "Design",
-   "posted": "2026-12-16",
-   "first_seen": "2026-11-26"
   },
   {
    "id": "13b444036db6",
@@ -414,18 +540,18 @@
    "first_seen": "2026-12-10"
   },
   {
-   "id": "610fb2149d4d",
-   "title": "Senior Product Manager",
+   "id": "ba2ab3161b80",
+   "title": "Internal Communications and Employer Branding Manager (Maternity Leave Cover)",
    "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-product-manager/8D.675",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/internal-communications-and-employer-branding-manager-maternity-leave-cover/65.57E",
    "location": "Tel Aviv",
    "region": "Israel",
    "remote": false,
-   "workplace": "On-site",
-   "department": "Product",
-   "function": "Product",
+   "workplace": "Hybrid",
+   "department": "Marketing",
+   "function": "Marketing",
    "posted": "2026-12-16",
-   "first_seen": "2026-12-16"
+   "first_seen": "2026-11-17"
   },
   {
    "id": "34240aa57806",
@@ -454,6 +580,48 @@
    "function": "Data & AI",
    "posted": "2026-12-16",
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "5a3a3dfa9ac6",
+   "title": "Senior Software Engineer - US Remote",
+   "company": "Matia",
+   "url": "https://jobs.ashbyhq.com/matia/b7fc15f2-9ee4-4b18-869d-870cdb1552f0",
+   "location": "Remote (USA), Miami preferred",
+   "region": "United States",
+   "remote": true,
+   "workplace": "",
+   "department": "Engineering",
+   "function": "Engineering",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "7ad46c9ac72a",
+   "title": "Sales Development Representative",
+   "company": "Matia",
+   "url": "https://jobs.ashbyhq.com/matia/41822bfc-ea6b-4a63-bb18-16d66cf8bc73",
+   "location": "Remote (USA)",
+   "region": "United States",
+   "remote": true,
+   "workplace": "Hybrid",
+   "department": "GTM",
+   "function": "Sales & BD",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "1ac5e87272b3",
+   "title": "Revenue Operations",
+   "company": "Matia",
+   "url": "https://jobs.ashbyhq.com/matia/1b579e8a-0eb6-4c15-90d3-851786caac65",
+   "location": "Remote (USA)",
+   "region": "United States",
+   "remote": true,
+   "workplace": "Remote",
+   "department": "GTM",
+   "function": "Operations",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-17"
   },
   {
    "id": "b8da7fb9247c",
@@ -624,20 +792,6 @@
    "first_seen": "2026-12-14"
   },
   {
-   "id": "adc3cf74e2e9",
-   "title": "QA Automation Team Lead",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/qa-automation-team-lead/8C.47C",
-   "location": "Poland",
-   "region": "Europe",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "R&D",
-   "function": "Engineering",
-   "posted": "2026-12-14",
-   "first_seen": "2026-11-05"
-  },
-  {
    "id": "7ca0d9cfeec4",
    "title": "Privacy & Compliance Counsel",
    "company": "Papaya",
@@ -650,20 +804,6 @@
    "function": "Finance & Legal",
    "posted": "2026-12-14",
    "first_seen": "2026-11-06"
-  },
-  {
-   "id": "7a89657160d8",
-   "title": "Customer Support Agent (Native-Level English)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/customer-support-agent-native-level-english/D4.474",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "CX",
-   "function": "Customer Success",
-   "posted": "2026-12-14",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "f8b9441e9716",
@@ -904,20 +1044,6 @@
    "first_seen": "2026-12-14"
   },
   {
-   "id": "75df030a30c6",
-   "title": "Project Coordinator",
-   "company": "Sensi AI",
-   "url": "https://jobs.ashbyhq.com/sensi-ai/4b496b59-3cc9-43b1-b985-c7d92d362df9",
-   "location": "Austin",
-   "region": "United States",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "General and Administrative",
-   "function": "Operations",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-14"
-  },
-  {
    "id": "0596a013000a",
    "title": "Product Lead",
    "company": "Sensi AI",
@@ -1142,20 +1268,6 @@
    "first_seen": "2026-12-07"
   },
   {
-   "id": "ba2ab3161b80",
-   "title": "Internal Communications and Employer Branding Manager (Maternity Leave Cover)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/internal-communications-and-employer-branding-manager-maternity-leave-cover/65.57E",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Marketing",
-   "function": "Marketing",
-   "posted": "2026-12-06",
-   "first_seen": "2026-11-17"
-  },
-  {
    "id": "b2b29c1e77fd",
    "title": "Data Engineer",
    "company": "HAAT Delivery",
@@ -1210,20 +1322,6 @@
    "function": "Operations",
    "posted": "2026-12-04",
    "first_seen": "2026-12-04"
-  },
-  {
-   "id": "e685781982a6",
-   "title": "Software Team Lead (Payments & Fraud)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/software-team-lead-payments--fraud/F4.477",
-   "location": "Poland",
-   "region": "Europe",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "R&D",
-   "function": "Engineering",
-   "posted": "2026-12-03",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "e30b3b486a44",
@@ -1574,20 +1672,6 @@
    "function": "Data & AI",
    "posted": "2026-11-10",
    "first_seen": "2026-11-10"
-  },
-  {
-   "id": "f6dfea1cde16",
-   "title": "Forward Deployed Engineer",
-   "company": "Opmed AI",
-   "url": "https://www.opmed.ai/careers/forward-deployed-engineer",
-   "location": "USA, East Coast",
-   "region": "United States",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "",
-   "function": "Engineering",
-   "posted": "2026-11-06",
-   "first_seen": "2026-11-06"
   },
   {
    "id": "f22efa4d13a9",
