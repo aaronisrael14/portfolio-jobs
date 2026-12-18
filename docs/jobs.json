@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-17T09:57:11+00:00",
+ "updated_at": "2026-12-18T09:42:30+00:00",
  "baseline": "2026-11-02",
- "job_count": 125,
+ "job_count": 130,
  "companies": [
   {
    "name": "Able",
@@ -132,7 +132,7 @@
    "fund": "SCV I",
    "description": "End-to-end food delivery platform that democratizes delivery in infrastructure-less areas.",
    "logo": "",
-   "job_count": 20,
+   "job_count": 21,
    "status": "ok"
   },
   {
@@ -231,7 +231,7 @@
    "fund": "HVL, SCV I",
    "description": "AI-powered in-home virtual care agent enabling accurate and qualitative elderly care.",
    "logo": "",
-   "job_count": 16,
+   "job_count": 20,
    "status": "ok"
   },
   {
@@ -358,6 +358,34 @@
  ],
  "jobs": [
   {
+   "id": "adc3cf74e2e9",
+   "title": "QA Automation Team Lead",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/qa-automation-team-lead/8C.47C",
+   "location": "Poland",
+   "region": "Europe",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "R&D",
+   "function": "Engineering",
+   "posted": "2026-12-18",
+   "first_seen": "2026-11-05"
+  },
+  {
+   "id": "68a09ae43fd5",
+   "title": "Customer Service Manager",
+   "company": "HAAT Delivery",
+   "url": "https://careers.haat.delivery/job?jobID=271",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "Strategy and Expansion",
+   "function": "Other",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "53c2ae2ff352",
    "title": "Senior Fullstack Developer",
    "company": "Vayu",
@@ -414,6 +442,76 @@
    "first_seen": "2026-12-17"
   },
   {
+   "id": "27aa20bdabbb",
+   "title": "Revenue Operations Manager, Top of Funnel",
+   "company": "Sensi AI",
+   "url": "https://jobs.ashbyhq.com/sensi-ai/8d26c93f-ad15-4b21-a6eb-d0eb05e7486f",
+   "location": "Austin",
+   "region": "United States",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Sales and Marketing",
+   "function": "Operations",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "66b384c1fd4d",
+   "title": "People Operations & Business Partner",
+   "company": "Sensi AI",
+   "url": "https://jobs.ashbyhq.com/sensi-ai/cd9ccb98-ce0d-4cb5-b901-0a98909155f4",
+   "location": "Austin",
+   "region": "United States",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "General and Administrative",
+   "function": "People",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "b0058b80d294",
+   "title": "Global Talent Acquisition Lead",
+   "company": "Sensi AI",
+   "url": "https://jobs.ashbyhq.com/sensi-ai/216fc6e5-e81f-41c0-a333-0bcaf78326ef",
+   "location": "Austin",
+   "region": "United States",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "General and Administrative",
+   "function": "People",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "c28a5fe8b5f6",
+   "title": "Deal Desk Manager",
+   "company": "Sensi AI",
+   "url": "https://jobs.ashbyhq.com/sensi-ai/7ec13323-311a-45e8-9614-fbd916e63c22",
+   "location": "Austin",
+   "region": "United States",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Sales and Marketing",
+   "function": "Sales & BD",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "a2b0a740da47",
+   "title": "UI/UX Team Lead",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/uiux-team-lead/F0.772",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Art",
+   "function": "Design",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "e685781982a6",
    "title": "Software Team Lead (Payments & Fraud)",
    "company": "Papaya",
@@ -442,20 +540,6 @@
    "first_seen": "2026-12-16"
   },
   {
-   "id": "adc3cf74e2e9",
-   "title": "QA Automation Team Lead",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/qa-automation-team-lead/8C.47C",
-   "location": "Poland",
-   "region": "Europe",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "R&D",
-   "function": "Engineering",
-   "posted": "2026-12-17",
-   "first_seen": "2026-11-05"
-  },
-  {
    "id": "7a89657160d8",
    "title": "Customer Support Agent (Native-Level English)",
    "company": "Papaya",
@@ -468,6 +552,20 @@
    "function": "Customer Success",
    "posted": "2026-12-17",
    "first_seen": "2026-11-02"
+  },
+  {
+   "id": "27e0eaec7bf2",
+   "title": "Business Analyst",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/F8.67F",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "Analytics",
+   "function": "Data & AI",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "88984fc71d15",
@@ -566,20 +664,6 @@
    "function": "Product",
    "posted": "2026-12-16",
    "first_seen": "2026-11-02"
-  },
-  {
-   "id": "27e0eaec7bf2",
-   "title": "Business Analyst",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/F8.67F",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "Analytics",
-   "function": "Data & AI",
-   "posted": "2026-12-16",
-   "first_seen": "2026-12-15"
   },
   {
    "id": "5a3a3dfa9ac6",
@@ -1140,20 +1224,6 @@
    "function": "Sales & BD",
    "posted": "2026-12-08",
    "first_seen": "2026-12-14"
-  },
-  {
-   "id": "2d57286398de",
-   "title": "Senior Unity Engineer",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-unity-engineer/A9.14B",
-   "location": "Poland",
-   "region": "Europe",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "R&D",
-   "function": "Engineering",
-   "posted": "2026-12-08",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "3f6b1dc417b0",
