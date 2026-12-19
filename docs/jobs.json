@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-18T09:42:30+00:00",
+ "updated_at": "2026-12-19T09:18:45+00:00",
  "baseline": "2026-11-02",
- "job_count": 130,
+ "job_count": 132,
  "companies": [
   {
    "name": "Able",
@@ -275,7 +275,7 @@
    "fund": "HVL",
    "description": "Property management system streamlining digital processes related to building operations.",
    "logo": "",
-   "job_count": 23,
+   "job_count": 25,
    "status": "ok"
   },
   {
@@ -358,6 +358,90 @@
  ],
  "jobs": [
   {
+   "id": "b8da7fb9247c",
+   "title": "Product Analyst",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/product-analyst/3A.473",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Analytics",
+   "function": "Product",
+   "posted": "2026-12-19",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "ba2ab3161b80",
+   "title": "Internal Communications and Employer Branding Manager (Maternity Leave Cover)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/internal-communications-and-employer-branding-manager-maternity-leave-cover/65.57E",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Marketing",
+   "function": "Marketing",
+   "posted": "2026-12-19",
+   "first_seen": "2026-11-17"
+  },
+  {
+   "id": "2a8dfc00da60",
+   "title": "Senior Software Engineer",
+   "company": "Daisy",
+   "url": "https://www.joindaisy.com/careers/d67547ec-4fc0-4826-800e-e1f89eebb7fa",
+   "location": "New York City",
+   "region": "United States",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Engineering",
+   "posted": "2026-12-19",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "2e0dd2cf0d2e",
+   "title": "Forward Deployed Engineer",
+   "company": "Daisy",
+   "url": "https://www.joindaisy.com/careers/27f288a7-a444-49a7-bc74-d02812bb739b",
+   "location": "New York City",
+   "region": "United States",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Engineering",
+   "posted": "2026-12-19",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "f8b9441e9716",
+   "title": "Deployment Strategist - Compliance (Fintech)",
+   "company": "Sedric",
+   "url": "https://www.comeet.com/jobs/sedric/0A.00F/deployment-strategist---compliance-fintech/B4.57E",
+   "location": "New York",
+   "region": "United States",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Post-sales",
+   "function": "Operations",
+   "posted": "2026-12-18",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "e2f2a09988af",
+   "title": "VP Product",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/vp-product/4C.F6D",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Product",
+   "function": "Product",
+   "posted": "2026-12-18",
+   "first_seen": "2026-11-02"
+  },
+  {
    "id": "adc3cf74e2e9",
    "title": "QA Automation Team Lead",
    "company": "Papaya",
@@ -370,6 +454,20 @@
    "function": "Engineering",
    "posted": "2026-12-18",
    "first_seen": "2026-11-05"
+  },
+  {
+   "id": "7a89657160d8",
+   "title": "Customer Support Agent (Native-Level English)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/customer-support-agent-native-level-english/D4.474",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "CX",
+   "function": "Customer Success",
+   "posted": "2026-12-18",
+   "first_seen": "2026-11-02"
   },
   {
    "id": "68a09ae43fd5",
@@ -540,20 +638,6 @@
    "first_seen": "2026-12-16"
   },
   {
-   "id": "7a89657160d8",
-   "title": "Customer Support Agent (Native-Level English)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/customer-support-agent-native-level-english/D4.474",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "CX",
-   "function": "Customer Success",
-   "posted": "2026-12-17",
-   "first_seen": "2026-11-02"
-  },
-  {
    "id": "27e0eaec7bf2",
    "title": "Business Analyst",
    "company": "Papaya",
@@ -596,20 +680,6 @@
    "first_seen": "2026-12-17"
   },
   {
-   "id": "e2f2a09988af",
-   "title": "VP Product",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/vp-product/4C.F6D",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Product",
-   "function": "Product",
-   "posted": "2026-12-16",
-   "first_seen": "2026-11-02"
-  },
-  {
    "id": "13b444036db6",
    "title": "UI/UX Designer Lead",
    "company": "Papaya",
@@ -636,20 +706,6 @@
    "function": "Product",
    "posted": "2026-12-16",
    "first_seen": "2026-12-10"
-  },
-  {
-   "id": "ba2ab3161b80",
-   "title": "Internal Communications and Employer Branding Manager (Maternity Leave Cover)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/internal-communications-and-employer-branding-manager-maternity-leave-cover/65.57E",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Marketing",
-   "function": "Marketing",
-   "posted": "2026-12-16",
-   "first_seen": "2026-11-17"
   },
   {
    "id": "34240aa57806",
@@ -706,20 +762,6 @@
    "function": "Operations",
    "posted": "2026-12-16",
    "first_seen": "2026-12-17"
-  },
-  {
-   "id": "b8da7fb9247c",
-   "title": "Product Analyst",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/product-analyst/3A.473",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Analytics",
-   "function": "Product",
-   "posted": "2026-12-15",
-   "first_seen": "2026-12-09"
   },
   {
    "id": "b8597c3eaec5",
@@ -888,20 +930,6 @@
    "function": "Finance & Legal",
    "posted": "2026-12-14",
    "first_seen": "2026-11-06"
-  },
-  {
-   "id": "f8b9441e9716",
-   "title": "Deployment Strategist - Compliance (Fintech)",
-   "company": "Sedric",
-   "url": "https://www.comeet.com/jobs/sedric/0A.00F/deployment-strategist---compliance-fintech/B4.57E",
-   "location": "New York",
-   "region": "United States",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Post-sales",
-   "function": "Operations",
-   "posted": "2026-12-13",
-   "first_seen": "2026-11-20"
   },
   {
    "id": "1080d620f531",
