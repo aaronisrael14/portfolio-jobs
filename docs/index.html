@@ -64,11 +64,11 @@ h1 { font: 700 clamp(32px, 4.4vw, 48px)/1.05 var(--font); letter-spacing: -0.02e
   border-radius: 14px; text-decoration: none; }
 .job a:hover { background: var(--card-hover); border-color: #5A5A5A; }
 .job .text { flex: 1; min-width: 0; }
-.title { font: 700 18px/1.35 var(--font); margin: 0; color: var(--ink); }
+.title { font: 700 18px/1.35 var(--font); margin: 0; color: var(--ink); display: flex; flex-wrap: wrap; align-items: center; column-gap: 10px; row-gap: 6px; }
 .sub { font-size: 15px; color: var(--body); margin-top: 4px; }
 .sub .dot { margin: 0 6px; color: var(--faint); }
 .tag { display: inline-block; font: 500 10.5px/1 var(--font); letter-spacing: 0.16em; text-transform: uppercase; padding: 4px 7px;
-  border: 1px solid var(--line); border-radius: 6px; color: var(--body); margin-left: 10px; vertical-align: 3px; }
+  border: 1px solid var(--line); border-radius: 6px; color: var(--body); flex: none; }
 .tag.new { border-color: var(--ink); color: var(--ink); }
 .apply { flex: none; font: 500 15.5px/1 var(--font); color: var(--ink); display: inline-flex; align-items: center; gap: 6px; }
 .apply svg { transition: transform .15s ease; }
@@ -98,7 +98,6 @@ footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--line);
   .job a { padding: 16px 16px; gap: 12px; align-items: flex-start; }
   .apply { font-size: 14.5px; margin-top: 2px; }
   .title { font-size: 16.5px; }
-  .tag { margin-left: 0; margin-top: 6px; vertical-align: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .apply svg { transition: none; } }
 </style>
