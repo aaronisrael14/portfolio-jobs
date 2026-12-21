@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-20T09:27:53+00:00",
+ "updated_at": "2026-12-21T10:42:49+00:00",
  "baseline": "2026-11-02",
- "job_count": 131,
+ "job_count": 132,
  "companies": [
   {
    "name": "Able",
@@ -132,7 +132,7 @@
    "fund": "SCV I",
    "description": "End-to-end food delivery platform that democratizes delivery in infrastructure-less areas.",
    "logo": "",
-   "job_count": 21,
+   "job_count": 22,
    "status": "ok"
   },
   {
@@ -368,7 +368,63 @@
    "workplace": "Hybrid",
    "department": "Product",
    "function": "Product",
-   "posted": "2026-12-20",
+   "posted": "2026-12-21",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "ba2ab3161b80",
+   "title": "Internal Communications and Employer Branding Manager (Maternity Leave Cover)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/internal-communications-and-employer-branding-manager-maternity-leave-cover/65.57E",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Marketing",
+   "function": "Marketing",
+   "posted": "2026-12-21",
+   "first_seen": "2026-11-17"
+  },
+  {
+   "id": "34240aa57806",
+   "title": "Game Economy Team Lead (Solitaire)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/game-economy-team-lead--solitaire/DF.270",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Games",
+   "function": "Product",
+   "posted": "2026-12-21",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "4b1b1f193205",
+   "title": "Unified Shift Manager",
+   "company": "HAAT Delivery",
+   "url": "https://careers.haat.delivery/job?jobID=272",
+   "location": "North / Center District, Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "Customer Service",
+   "function": "Other",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "d4e1ffb263ae",
+   "title": "Senior Account Manager",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-account-manager/DD.277",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Growth",
+   "function": "Sales & BD",
+   "posted": "2026-12-21",
    "first_seen": "2026-11-02"
   },
   {
@@ -442,20 +498,6 @@
    "first_seen": "2026-12-20"
   },
   {
-   "id": "d4e1ffb263ae",
-   "title": "Senior Account Manager",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-account-manager/DD.277",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Growth",
-   "function": "Sales & BD",
-   "posted": "2026-12-20",
-   "first_seen": "2026-11-02"
-  },
-  {
    "id": "3f6b1dc417b0",
    "title": "Machine Learning Engineer",
    "company": "BigaBid",
@@ -524,20 +566,6 @@
    "function": "Product",
    "posted": "2026-12-19",
    "first_seen": "2026-12-09"
-  },
-  {
-   "id": "ba2ab3161b80",
-   "title": "Internal Communications and Employer Branding Manager (Maternity Leave Cover)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/internal-communications-and-employer-branding-manager-maternity-leave-cover/65.57E",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Marketing",
-   "function": "Marketing",
-   "posted": "2026-12-19",
-   "first_seen": "2026-11-17"
   },
   {
    "id": "2a8dfc00da60",
@@ -774,20 +802,6 @@
    "workplace": "Hybrid",
    "department": "Art",
    "function": "Design",
-   "posted": "2026-12-16",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "34240aa57806",
-   "title": "Game Economy Team Lead (Solitaire)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/game-economy-team-lead--solitaire/DF.270",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Games",
-   "function": "Product",
    "posted": "2026-12-16",
    "first_seen": "2026-11-02"
   },
