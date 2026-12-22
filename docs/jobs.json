@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-21T10:42:49+00:00",
+ "updated_at": "2026-12-22T10:21:14+00:00",
  "baseline": "2026-11-02",
- "job_count": 132,
+ "job_count": 133,
  "companies": [
   {
    "name": "Able",
@@ -132,7 +132,7 @@
    "fund": "SCV I",
    "description": "End-to-end food delivery platform that democratizes delivery in infrastructure-less areas.",
    "logo": "",
-   "job_count": 22,
+   "job_count": 21,
    "status": "ok"
   },
   {
@@ -308,7 +308,7 @@
    "fund": "HVL",
    "description": "Holistic digital platform redesigning couples' therapy for the modern world.",
    "logo": "",
-   "job_count": 3,
+   "job_count": 6,
    "status": "ok"
   },
   {
@@ -319,7 +319,7 @@
    "fund": "HVL",
    "description": "Mobile gaming platform turning popular games into skills-based, real money tournaments.",
    "logo": "",
-   "job_count": 13,
+   "job_count": 12,
    "status": "ok"
   },
   {
@@ -358,6 +358,132 @@
  ],
  "jobs": [
   {
+   "id": "72378562e1b0",
+   "title": "Senior Backend Software Engineer",
+   "company": "Sedric",
+   "url": "https://www.comeet.com/jobs/sedric/0A.00F/senior-backend-software-engineer/EC.077",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "RnD",
+   "function": "Engineering",
+   "posted": "2026-12-22",
+   "first_seen": "2026-11-17"
+  },
+  {
+   "id": "13b444036db6",
+   "title": "UI/UX Designer Lead",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/uiux-designer-lead/68.479",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Art",
+   "function": "Design",
+   "posted": "2026-12-22",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "610fb2149d4d",
+   "title": "Senior Product Manager",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-product-manager/8D.675",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "Product",
+   "function": "Product",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "adc3cf74e2e9",
+   "title": "QA Automation Team Lead",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/qa-automation-team-lead/8C.47C",
+   "location": "Poland",
+   "region": "Europe",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "R&D",
+   "function": "Engineering",
+   "posted": "2026-12-22",
+   "first_seen": "2026-11-05"
+  },
+  {
+   "id": "7a89657160d8",
+   "title": "Customer Support Agent (Native-Level English)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/customer-support-agent-native-level-english/D4.474",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "CX",
+   "function": "Customer Success",
+   "posted": "2026-12-22",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "f38c81ba6d75",
+   "title": "Business Analyst",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/3A.473",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Analytics",
+   "function": "Data & AI",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "27e0eaec7bf2",
+   "title": "Business Analyst",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/F8.67F",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "Analytics",
+   "function": "Data & AI",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "473f58bddab3",
+   "title": "Menu Builder",
+   "company": "HAAT Delivery",
+   "url": "https://careers.haat.delivery/job?jobID=211",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "Commercial",
+   "function": "Other",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "d4e1ffb263ae",
+   "title": "Senior Account Manager",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-account-manager/DD.277",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Growth",
+   "function": "Sales & BD",
+   "posted": "2026-12-22",
+   "first_seen": "2026-11-02"
+  },
+  {
    "id": "e2f2a09988af",
    "title": "VP Product",
    "company": "Papaya",
@@ -370,20 +496,6 @@
    "function": "Product",
    "posted": "2026-12-21",
    "first_seen": "2026-11-02"
-  },
-  {
-   "id": "ba2ab3161b80",
-   "title": "Internal Communications and Employer Branding Manager (Maternity Leave Cover)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/internal-communications-and-employer-branding-manager-maternity-leave-cover/65.57E",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Marketing",
-   "function": "Marketing",
-   "posted": "2026-12-21",
-   "first_seen": "2026-11-17"
   },
   {
    "id": "34240aa57806",
@@ -400,6 +512,48 @@
    "first_seen": "2026-11-02"
   },
   {
+   "id": "8afa3e4d7069",
+   "title": "Couples Therapist",
+   "company": "Our Ritual",
+   "url": "https://jobs.ashbyhq.com/OurRitual/6093a054-4273-4bb7-b144-26b0546b0502",
+   "location": "Argentina",
+   "region": "",
+   "remote": true,
+   "workplace": "Remote",
+   "department": "Relationship Experts",
+   "function": "Other",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "59ea86292706",
+   "title": "Couples Therapist",
+   "company": "Our Ritual",
+   "url": "https://jobs.ashbyhq.com/OurRitual/53cb7db5-78fb-42c9-85b0-533117a67b53",
+   "location": "Australia",
+   "region": "Asia-Pacific",
+   "remote": true,
+   "workplace": "Remote",
+   "department": "Relationship Experts",
+   "function": "Other",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "70c1754a5d07",
+   "title": "Couples Therapist",
+   "company": "Our Ritual",
+   "url": "https://jobs.ashbyhq.com/OurRitual/a46d8b2e-7b72-4cd6-b541-059a476fdb88",
+   "location": "Canada",
+   "region": "",
+   "remote": true,
+   "workplace": "Remote",
+   "department": "Relationship Experts",
+   "function": "Other",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "4b1b1f193205",
    "title": "Unified Shift Manager",
    "company": "HAAT Delivery",
@@ -414,18 +568,18 @@
    "first_seen": "2026-12-21"
   },
   {
-   "id": "d4e1ffb263ae",
-   "title": "Senior Account Manager",
+   "id": "3f6b1dc417b0",
+   "title": "Machine Learning Engineer",
    "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-account-manager/DD.277",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/machine-learning-engineer/52.E58",
    "location": "Israel",
    "region": "Israel",
    "remote": false,
    "workplace": "Hybrid",
-   "department": "Growth",
-   "function": "Sales & BD",
+   "department": "Engineering",
+   "function": "Data & AI",
    "posted": "2026-12-21",
-   "first_seen": "2026-11-02"
+   "first_seen": "2026-11-19"
   },
   {
    "id": "a2b0a740da47",
@@ -470,20 +624,6 @@
    "first_seen": "2026-11-06"
   },
   {
-   "id": "27e0eaec7bf2",
-   "title": "Business Analyst",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/F8.67F",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "Analytics",
-   "function": "Data & AI",
-   "posted": "2026-12-20",
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": "52cf8cfe82e9",
    "title": "Customer Service Manager",
    "company": "HAAT Delivery",
@@ -496,20 +636,6 @@
    "function": "Other",
    "posted": "2026-12-20",
    "first_seen": "2026-12-20"
-  },
-  {
-   "id": "3f6b1dc417b0",
-   "title": "Machine Learning Engineer",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/machine-learning-engineer/52.E58",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Engineering",
-   "function": "Data & AI",
-   "posted": "2026-12-20",
-   "first_seen": "2026-11-19"
   },
   {
    "id": "086167f2cd96",
@@ -538,34 +664,6 @@
    "function": "Sales & BD",
    "posted": "2026-12-20",
    "first_seen": "2026-11-02"
-  },
-  {
-   "id": "adc3cf74e2e9",
-   "title": "QA Automation Team Lead",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/qa-automation-team-lead/8C.47C",
-   "location": "Poland",
-   "region": "Europe",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "R&D",
-   "function": "Engineering",
-   "posted": "2026-12-19",
-   "first_seen": "2026-11-05"
-  },
-  {
-   "id": "b8da7fb9247c",
-   "title": "Product Analyst",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/product-analyst/3A.473",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Analytics",
-   "function": "Product",
-   "posted": "2026-12-19",
-   "first_seen": "2026-12-09"
   },
   {
    "id": "2a8dfc00da60",
@@ -608,20 +706,6 @@
    "function": "Operations",
    "posted": "2026-12-18",
    "first_seen": "2026-11-20"
-  },
-  {
-   "id": "7a89657160d8",
-   "title": "Customer Support Agent (Native-Level English)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/customer-support-agent-native-level-english/D4.474",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "CX",
-   "function": "Customer Success",
-   "posted": "2026-12-18",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "53c2ae2ff352",
@@ -750,20 +834,6 @@
    "first_seen": "2026-11-02"
   },
   {
-   "id": "610fb2149d4d",
-   "title": "Senior Product Manager",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-product-manager/8D.675",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "Product",
-   "function": "Product",
-   "posted": "2026-12-17",
-   "first_seen": "2026-12-16"
-  },
-  {
    "id": "88984fc71d15",
    "title": "Forward Deployed Engineer",
    "company": "Opmed AI",
@@ -790,20 +860,6 @@
    "function": "Product",
    "posted": "2026-12-17",
    "first_seen": "2026-12-17"
-  },
-  {
-   "id": "13b444036db6",
-   "title": "UI/UX Designer Lead",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/uiux-designer-lead/68.479",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Art",
-   "function": "Design",
-   "posted": "2026-12-16",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "5a3a3dfa9ac6",
@@ -1070,20 +1126,6 @@
    "function": "Data & AI",
    "posted": "2026-12-09",
    "first_seen": "2026-12-14"
-  },
-  {
-   "id": "72378562e1b0",
-   "title": "Senior Backend Software Engineer",
-   "company": "Sedric",
-   "url": "https://www.comeet.com/jobs/sedric/0A.00F/senior-backend-software-engineer/EC.077",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "RnD",
-   "function": "Engineering",
-   "posted": "2026-12-09",
-   "first_seen": "2026-11-17"
   },
   {
    "id": "14c281591e2c",
@@ -1726,34 +1768,6 @@
    "workplace": "",
    "department": "Strategy and Expansion",
    "function": "Sales & BD",
-   "posted": "2026-11-16",
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "0e417d1e1ffc",
-   "title": "Commercial Back Office Specialist",
-   "company": "HAAT Delivery",
-   "url": "https://careers.haat.delivery/job?jobID=178",
-   "location": "North / Center District, Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "",
-   "department": "Commercial",
-   "function": "Operations",
-   "posted": "2026-11-16",
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "da98b2e6d1d8",
-   "title": "Bookkeeper",
-   "company": "HAAT Delivery",
-   "url": "https://careers.haat.delivery/job?jobID=224",
-   "location": "Umm al-Fahm, Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "",
-   "department": "Finance",
-   "function": "Finance & Legal",
    "posted": "2026-11-16",
    "first_seen": "2026-11-16"
   },
