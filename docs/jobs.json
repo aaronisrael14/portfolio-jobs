@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-22T10:21:14+00:00",
+ "updated_at": "2026-12-23T10:13:06+00:00",
  "baseline": "2026-11-02",
- "job_count": 133,
+ "job_count": 136,
  "companies": [
   {
    "name": "Able",
@@ -198,7 +198,7 @@
    "fund": "SCV I",
    "description": "Usage-based billing and modern AR platform helping SaaS businesses approach complex pricing and subscription models.",
    "logo": "",
-   "job_count": 4,
+   "job_count": 0,
    "status": "ok"
   },
   {
@@ -231,7 +231,7 @@
    "fund": "HVL, SCV I",
    "description": "AI-powered in-home virtual care agent enabling accurate and qualitative elderly care.",
    "logo": "",
-   "job_count": 20,
+   "job_count": 19,
    "status": "ok"
   },
   {
@@ -308,7 +308,7 @@
    "fund": "HVL",
    "description": "Holistic digital platform redesigning couples' therapy for the modern world.",
    "logo": "",
-   "job_count": 6,
+   "job_count": 15,
    "status": "ok"
   },
   {
@@ -319,7 +319,7 @@
    "fund": "HVL",
    "description": "Mobile gaming platform turning popular games into skills-based, real money tournaments.",
    "logo": "",
-   "job_count": 12,
+   "job_count": 11,
    "status": "ok"
   },
   {
@@ -358,6 +358,48 @@
  ],
  "jobs": [
   {
+   "id": "c66369f9702e",
+   "title": "Technical Product Manager",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/technical-product-manager/28.671",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Product",
+   "function": "Product",
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "db254f83651c",
+   "title": "Machine Learning Research Engineer",
+   "company": "Ghostlayer",
+   "url": "https://myghostlayer.com/careers/apply/ml-research-engineer",
+   "location": "Giv'atayim",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Data & AI",
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "d4e1ffb263ae",
+   "title": "Senior Account Manager",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-account-manager/DD.277",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Growth",
+   "function": "Sales & BD",
+   "posted": "2026-12-23",
+   "first_seen": "2026-11-02"
+  },
+  {
    "id": "72378562e1b0",
    "title": "Senior Backend Software Engineer",
    "company": "Sedric",
@@ -370,6 +412,20 @@
    "function": "Engineering",
    "posted": "2026-12-22",
    "first_seen": "2026-11-17"
+  },
+  {
+   "id": "961001a82ef0",
+   "title": "Executive Assistant & Admin Operations Manager",
+   "company": "Sedric",
+   "url": "https://www.comeet.com/jobs/sedric/0A.00F/executive-assistant--admin-operations-manager/56.77D",
+   "location": "New York",
+   "region": "United States",
+   "remote": true,
+   "workplace": "Remote",
+   "department": "G&A",
+   "function": "Operations",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23"
   },
   {
    "id": "13b444036db6",
@@ -414,6 +470,20 @@
    "first_seen": "2026-11-05"
   },
   {
+   "id": "34240aa57806",
+   "title": "Game Economy Team Lead (Solitaire)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/game-economy-team-lead--solitaire/DF.270",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Games",
+   "function": "Product",
+   "posted": "2026-12-22",
+   "first_seen": "2026-11-02"
+  },
+  {
    "id": "7a89657160d8",
    "title": "Customer Support Agent (Native-Level English)",
    "company": "Papaya",
@@ -426,20 +496,6 @@
    "function": "Customer Success",
    "posted": "2026-12-22",
    "first_seen": "2026-11-02"
-  },
-  {
-   "id": "f38c81ba6d75",
-   "title": "Business Analyst",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/3A.473",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Analytics",
-   "function": "Data & AI",
-   "posted": "2026-12-22",
-   "first_seen": "2026-12-22"
   },
   {
    "id": "27e0eaec7bf2",
@@ -456,6 +512,132 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "85332bc2c764",
+   "title": "Couples Therapist",
+   "company": "Our Ritual",
+   "url": "https://jobs.ashbyhq.com/OurRitual/33f371d9-98b7-4023-8a99-06706c070b01",
+   "location": "Halifax",
+   "region": "",
+   "remote": true,
+   "workplace": "Remote",
+   "department": "Relationship Experts",
+   "function": "Other",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "21913e6b87e9",
+   "title": "Couples Therapist",
+   "company": "Our Ritual",
+   "url": "https://jobs.ashbyhq.com/OurRitual/54d84fbc-8644-42c8-ade0-573b760ccc97",
+   "location": "Brisbane",
+   "region": "",
+   "remote": true,
+   "workplace": "Remote",
+   "department": "Relationship Experts",
+   "function": "Other",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "389d0740d883",
+   "title": "Couples Therapist",
+   "company": "Our Ritual",
+   "url": "https://jobs.ashbyhq.com/OurRitual/7077b33e-63f6-42b0-9250-2d8c2ccc1e5a",
+   "location": "Melbourne",
+   "region": "",
+   "remote": true,
+   "workplace": "Remote",
+   "department": "Relationship Experts",
+   "function": "Other",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "84a92446a28d",
+   "title": "Couples Therapist",
+   "company": "Our Ritual",
+   "url": "https://jobs.ashbyhq.com/OurRitual/28e9ecbe-43a8-4cdf-86f4-2eb3c2826146",
+   "location": "Ottawa",
+   "region": "",
+   "remote": true,
+   "workplace": "Remote",
+   "department": "Relationship Experts",
+   "function": "Other",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "cd68334e731b",
+   "title": "Couples Therapist",
+   "company": "Our Ritual",
+   "url": "https://jobs.ashbyhq.com/OurRitual/599649e6-212f-4414-9abe-24f6d015167e",
+   "location": "Edmonton",
+   "region": "",
+   "remote": true,
+   "workplace": "Remote",
+   "department": "Relationship Experts",
+   "function": "Other",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "7f886219f351",
+   "title": "Couples Therapist",
+   "company": "Our Ritual",
+   "url": "https://jobs.ashbyhq.com/OurRitual/af576bd1-acc5-4cff-8390-e49fbe25ba85",
+   "location": "Buenos Aires",
+   "region": "",
+   "remote": true,
+   "workplace": "Remote",
+   "department": "Relationship Experts",
+   "function": "Other",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "1eeea6f87c95",
+   "title": "Couples Therapist",
+   "company": "Our Ritual",
+   "url": "https://jobs.ashbyhq.com/OurRitual/cac886a5-0e13-47f8-bac7-5d41f3813aa5",
+   "location": "Calgary",
+   "region": "",
+   "remote": false,
+   "workplace": "",
+   "department": "Relationship Experts",
+   "function": "Other",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "700cc73b7d17",
+   "title": "Couples Therapist",
+   "company": "Our Ritual",
+   "url": "https://jobs.ashbyhq.com/OurRitual/4da551b6-3aa9-4142-b688-8c954e959d1b",
+   "location": "Adelaide",
+   "region": "",
+   "remote": true,
+   "workplace": "Remote",
+   "department": "Relationship Experts",
+   "function": "Other",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "cdd0e79fcd07",
+   "title": "Couples Therapist",
+   "company": "Our Ritual",
+   "url": "https://jobs.ashbyhq.com/OurRitual/03958213-c8e4-4d20-9777-cd776174591f",
+   "location": "Perth",
+   "region": "",
+   "remote": true,
+   "workplace": "Remote",
+   "department": "Relationship Experts",
+   "function": "Other",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "473f58bddab3",
    "title": "Menu Builder",
    "company": "HAAT Delivery",
@@ -470,20 +652,6 @@
    "first_seen": "2026-12-22"
   },
   {
-   "id": "d4e1ffb263ae",
-   "title": "Senior Account Manager",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-account-manager/DD.277",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Growth",
-   "function": "Sales & BD",
-   "posted": "2026-12-22",
-   "first_seen": "2026-11-02"
-  },
-  {
    "id": "e2f2a09988af",
    "title": "VP Product",
    "company": "Papaya",
@@ -493,20 +661,6 @@
    "remote": false,
    "workplace": "Hybrid",
    "department": "Product",
-   "function": "Product",
-   "posted": "2026-12-21",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "34240aa57806",
-   "title": "Game Economy Team Lead (Solitaire)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/game-economy-team-lead--solitaire/DF.270",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Games",
    "function": "Product",
    "posted": "2026-12-21",
    "first_seen": "2026-11-02"
@@ -594,20 +748,6 @@
    "function": "Design",
    "posted": "2026-12-20",
    "first_seen": "2026-12-18"
-  },
-  {
-   "id": "c66369f9702e",
-   "title": "Technical Product Manager",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/technical-product-manager/28.671",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Product",
-   "function": "Product",
-   "posted": "2026-12-20",
-   "first_seen": "2026-12-10"
   },
   {
    "id": "7ca0d9cfeec4",
@@ -706,62 +846,6 @@
    "function": "Operations",
    "posted": "2026-12-18",
    "first_seen": "2026-11-20"
-  },
-  {
-   "id": "53c2ae2ff352",
-   "title": "Senior Fullstack Developer",
-   "company": "Vayu",
-   "url": "https://withvayu.com/job/senior-fullstack-developer/",
-   "location": "Tel Aviv, Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "",
-   "department": "",
-   "function": "Engineering",
-   "posted": "2026-12-17",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "id": "17ea2c1426ea",
-   "title": "Sales Development Representative",
-   "company": "Vayu",
-   "url": "https://withvayu.com/job/sales-development-representative/",
-   "location": "Tel Aviv, Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "",
-   "department": "",
-   "function": "Sales & BD",
-   "posted": "2026-12-17",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "id": "dbd3c0f3abcf",
-   "title": "R&D Team Lead",
-   "company": "Vayu",
-   "url": "https://withvayu.com/job/rd-team-lead/",
-   "location": "Tel Aviv, Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "",
-   "department": "",
-   "function": "Engineering",
-   "posted": "2026-12-17",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "id": "bb8c284c1923",
-   "title": "Customer Success & Support Specialist",
-   "company": "Vayu",
-   "url": "https://withvayu.com/job/support-specialist/",
-   "location": "Remote - EST",
-   "region": "United States",
-   "remote": true,
-   "workplace": "",
-   "department": "",
-   "function": "Customer Success",
-   "posted": "2026-12-17",
-   "first_seen": "2026-12-17"
   },
   {
    "id": "27aa20bdabbb",
@@ -1128,20 +1212,6 @@
    "first_seen": "2026-12-14"
   },
   {
-   "id": "14c281591e2c",
-   "title": "Product Manager",
-   "company": "Sedric",
-   "url": "https://www.comeet.com/jobs/sedric/0A.00F/product-manager/15.579",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Product",
-   "function": "Product",
-   "posted": "2026-12-09",
-   "first_seen": "2026-11-17"
-  },
-  {
    "id": "4ebc948f7add",
    "title": "AI Engineering Tech Lead – Hands-on",
    "company": "Sedric",
@@ -1264,20 +1334,6 @@
    "workplace": "Remote",
    "department": "Research and Development",
    "function": "Product",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "id": "29bb215ae92f",
-   "title": "Implementation Manager (Mid West)",
-   "company": "Sensi AI",
-   "url": "https://jobs.ashbyhq.com/sensi-ai/a72b4e9b-5902-4554-b3cc-d1ee26722ef8",
-   "location": "Remote",
-   "region": "",
-   "remote": true,
-   "workplace": "Remote",
-   "department": "Sales and Marketing",
-   "function": "Customer Success",
    "posted": "2026-12-08",
    "first_seen": "2026-12-14"
   },
@@ -1670,20 +1726,6 @@
    "workplace": "",
    "department": "",
    "function": "Data & AI",
-   "posted": "2026-11-25",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "33fc23abf319",
-   "title": "Embedded AI Engineer",
-   "company": "Ghostlayer",
-   "url": "https://myghostlayer.com/careers/apply/embedded-algo",
-   "location": "Giv'atayim",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "",
-   "department": "",
-   "function": "Engineering",
    "posted": "2026-11-25",
    "first_seen": "2026-11-25"
   },
