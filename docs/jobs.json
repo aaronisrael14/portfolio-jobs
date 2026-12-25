@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-24T10:30:15+00:00",
+ "updated_at": "2026-12-25T10:40:52+00:00",
  "baseline": "2026-11-02",
- "job_count": 146,
+ "job_count": 150,
  "companies": [
   {
    "name": "Able",
@@ -308,7 +308,7 @@
    "fund": "HVL",
    "description": "Holistic digital platform redesigning couples' therapy for the modern world.",
    "logo": "",
-   "job_count": 21,
+   "job_count": 25,
    "status": "ok"
   },
   {
@@ -357,6 +357,34 @@
   }
  ],
  "jobs": [
+  {
+   "id": "e2f2a09988af",
+   "title": "VP Product",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/vp-product/4C.F6D",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Product",
+   "function": "Product",
+   "posted": "2026-12-25",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "adc3cf74e2e9",
+   "title": "QA Automation Team Lead",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/qa-automation-team-lead/8C.47C",
+   "location": "Poland",
+   "region": "Europe",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "R&D",
+   "function": "Engineering",
+   "posted": "2026-12-25",
+   "first_seen": "2026-11-05"
+  },
   {
    "id": "53c2ae2ff352",
    "title": "Senior Fullstack Developer",
@@ -414,20 +442,6 @@
    "first_seen": "2026-12-24"
   },
   {
-   "id": "e2f2a09988af",
-   "title": "VP Product",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/vp-product/4C.F6D",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Product",
-   "function": "Product",
-   "posted": "2026-12-24",
-   "first_seen": "2026-11-02"
-  },
-  {
    "id": "c66369f9702e",
    "title": "Technical Product Manager",
    "company": "Papaya",
@@ -440,6 +454,90 @@
    "function": "Product",
    "posted": "2026-12-24",
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "7680429096c9",
+   "title": "Couples Therapist",
+   "company": "Our Ritual",
+   "url": "https://jobs.ashbyhq.com/OurRitual/1c4f2a40-e9b3-4a0e-90c3-ba684694fd7b",
+   "location": "Montreal",
+   "region": "",
+   "remote": true,
+   "workplace": "Remote",
+   "department": "Relationship Experts",
+   "function": "Other",
+   "posted": "2026-12-24",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "c3f90146b7e8",
+   "title": "Couples Therapist",
+   "company": "Our Ritual",
+   "url": "https://jobs.ashbyhq.com/OurRitual/2712ea85-b8e8-4da9-8661-c4acc3d98fb2",
+   "location": "Richmond Hill",
+   "region": "",
+   "remote": true,
+   "workplace": "Remote",
+   "department": "Relationship Experts",
+   "function": "Other",
+   "posted": "2026-12-24",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "2fe9b738d8a0",
+   "title": "Couples Therapist",
+   "company": "Our Ritual",
+   "url": "https://jobs.ashbyhq.com/OurRitual/154bb2df-e0a4-4f37-83bd-679fba8556a9",
+   "location": "Toronto",
+   "region": "",
+   "remote": true,
+   "workplace": "Remote",
+   "department": "Relationship Experts",
+   "function": "Other",
+   "posted": "2026-12-24",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "41a40ac2802a",
+   "title": "Couples Therapist",
+   "company": "Our Ritual",
+   "url": "https://jobs.ashbyhq.com/OurRitual/bd8f3778-7c61-4ccb-af73-48e7ace0a7f4",
+   "location": "Vancouver",
+   "region": "",
+   "remote": true,
+   "workplace": "Remote",
+   "department": "Relationship Experts",
+   "function": "Other",
+   "posted": "2026-12-24",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "cee9dad4ecac",
+   "title": "Senior Big Data Engineer",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-big-data-engineer/1D.053",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Engineering",
+   "function": "Data & AI",
+   "posted": "2026-12-24",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "d4e1ffb263ae",
+   "title": "Senior Account Manager",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-account-manager/DD.277",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Growth",
+   "function": "Sales & BD",
+   "posted": "2026-12-24",
+   "first_seen": "2026-11-02"
   },
   {
    "id": "0b5456e5b9dc",
@@ -482,20 +580,6 @@
    "function": "Product",
    "posted": "2026-12-23",
    "first_seen": "2026-12-16"
-  },
-  {
-   "id": "adc3cf74e2e9",
-   "title": "QA Automation Team Lead",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/qa-automation-team-lead/8C.47C",
-   "location": "Poland",
-   "region": "Europe",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "R&D",
-   "function": "Engineering",
-   "posted": "2026-12-23",
-   "first_seen": "2026-11-05"
   },
   {
    "id": "27e0eaec7bf2",
@@ -608,20 +692,6 @@
    "function": "Data & AI",
    "posted": "2026-12-23",
    "first_seen": "2026-12-23"
-  },
-  {
-   "id": "d4e1ffb263ae",
-   "title": "Senior Account Manager",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-account-manager/DD.277",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Growth",
-   "function": "Sales & BD",
-   "posted": "2026-12-23",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "72378562e1b0",
@@ -1364,20 +1434,6 @@
    "function": "Engineering",
    "posted": "2026-12-09",
    "first_seen": "2026-10-28"
-  },
-  {
-   "id": "cee9dad4ecac",
-   "title": "Senior Big Data Engineer",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-big-data-engineer/1D.053",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Engineering",
-   "function": "Data & AI",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-01"
   },
   {
    "id": "36391d1acd95",
