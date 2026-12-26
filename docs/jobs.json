@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T10:40:52+00:00",
+ "updated_at": "2026-12-26T10:08:27+00:00",
  "baseline": "2026-11-02",
  "job_count": 150,
  "companies": [
@@ -368,8 +368,22 @@
    "workplace": "Hybrid",
    "department": "Product",
    "function": "Product",
-   "posted": "2026-12-25",
+   "posted": "2026-12-26",
    "first_seen": "2026-11-02"
+  },
+  {
+   "id": "c66369f9702e",
+   "title": "Technical Product Manager",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/technical-product-manager/28.671",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Product",
+   "function": "Product",
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-10"
   },
   {
    "id": "adc3cf74e2e9",
@@ -382,8 +396,22 @@
    "workplace": "On-site",
    "department": "R&D",
    "function": "Engineering",
-   "posted": "2026-12-25",
+   "posted": "2026-12-26",
    "first_seen": "2026-11-05"
+  },
+  {
+   "id": "d4e1ffb263ae",
+   "title": "Senior Account Manager",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-account-manager/DD.277",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Growth",
+   "function": "Sales & BD",
+   "posted": "2026-12-26",
+   "first_seen": "2026-11-02"
   },
   {
    "id": "53c2ae2ff352",
@@ -440,20 +468,6 @@
    "function": "Customer Success",
    "posted": "2026-12-24",
    "first_seen": "2026-12-24"
-  },
-  {
-   "id": "c66369f9702e",
-   "title": "Technical Product Manager",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/technical-product-manager/28.671",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Product",
-   "function": "Product",
-   "posted": "2026-12-24",
-   "first_seen": "2026-12-10"
   },
   {
    "id": "7680429096c9",
@@ -524,20 +538,6 @@
    "function": "Data & AI",
    "posted": "2026-12-24",
    "first_seen": "2026-12-01"
-  },
-  {
-   "id": "d4e1ffb263ae",
-   "title": "Senior Account Manager",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-account-manager/DD.277",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Growth",
-   "function": "Sales & BD",
-   "posted": "2026-12-24",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "0b5456e5b9dc",
