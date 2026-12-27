@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-26T10:08:27+00:00",
+ "updated_at": "2026-12-27T10:23:40+00:00",
  "baseline": "2026-11-02",
- "job_count": 150,
+ "job_count": 149,
  "companies": [
   {
    "name": "Able",
@@ -319,7 +319,7 @@
    "fund": "HVL",
    "description": "Mobile gaming platform turning popular games into skills-based, real money tournaments.",
    "logo": "",
-   "job_count": 11,
+   "job_count": 10,
    "status": "ok"
   },
   {
@@ -368,22 +368,36 @@
    "workplace": "Hybrid",
    "department": "Product",
    "function": "Product",
-   "posted": "2026-12-26",
+   "posted": "2026-12-27",
    "first_seen": "2026-11-02"
   },
   {
-   "id": "c66369f9702e",
-   "title": "Technical Product Manager",
+   "id": "a2b0a740da47",
+   "title": "UI/UX Team Lead",
    "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/technical-product-manager/28.671",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/uiux-team-lead/F0.772",
    "location": "Tel Aviv",
    "region": "Israel",
    "remote": false,
    "workplace": "Hybrid",
+   "department": "Art",
+   "function": "Design",
+   "posted": "2026-12-27",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "610fb2149d4d",
+   "title": "Senior Product Manager",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-product-manager/8D.675",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "On-site",
    "department": "Product",
    "function": "Product",
-   "posted": "2026-12-26",
-   "first_seen": "2026-12-10"
+   "posted": "2026-12-27",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "adc3cf74e2e9",
@@ -396,8 +410,36 @@
    "workplace": "On-site",
    "department": "R&D",
    "function": "Engineering",
-   "posted": "2026-12-26",
+   "posted": "2026-12-27",
    "first_seen": "2026-11-05"
+  },
+  {
+   "id": "7ca0d9cfeec4",
+   "title": "Privacy & Compliance Counsel",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/privacy--compliance-counsel/5D.47D",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "Legal",
+   "function": "Finance & Legal",
+   "posted": "2026-12-27",
+   "first_seen": "2026-11-06"
+  },
+  {
+   "id": "27e0eaec7bf2",
+   "title": "Business Analyst",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/F8.67F",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "Analytics",
+   "function": "Data & AI",
+   "posted": "2026-12-27",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "d4e1ffb263ae",
@@ -410,6 +452,20 @@
    "workplace": "Hybrid",
    "department": "Growth",
    "function": "Sales & BD",
+   "posted": "2026-12-27",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "7a89657160d8",
+   "title": "Customer Support Agent (Native-Level English)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/customer-support-agent-native-level-english/D4.474",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "CX",
+   "function": "Customer Success",
    "posted": "2026-12-26",
    "first_seen": "2026-11-02"
   },
@@ -554,48 +610,6 @@
    "first_seen": "2026-12-24"
   },
   {
-   "id": "a2b0a740da47",
-   "title": "UI/UX Team Lead",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/uiux-team-lead/F0.772",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Art",
-   "function": "Design",
-   "posted": "2026-12-23",
-   "first_seen": "2026-12-18"
-  },
-  {
-   "id": "610fb2149d4d",
-   "title": "Senior Product Manager",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-product-manager/8D.675",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "Product",
-   "function": "Product",
-   "posted": "2026-12-23",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "id": "27e0eaec7bf2",
-   "title": "Business Analyst",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/F8.67F",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "Analytics",
-   "function": "Data & AI",
-   "posted": "2026-12-23",
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": "e4f2a3ab1feb",
    "title": "Couples Therapist",
    "company": "Our Ritual",
@@ -732,20 +746,6 @@
    "workplace": "Hybrid",
    "department": "Games",
    "function": "Product",
-   "posted": "2026-12-22",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "7a89657160d8",
-   "title": "Customer Support Agent (Native-Level English)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/customer-support-agent-native-level-english/D4.474",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "CX",
-   "function": "Customer Success",
    "posted": "2026-12-22",
    "first_seen": "2026-11-02"
   },
@@ -958,20 +958,6 @@
    "function": "Data & AI",
    "posted": "2026-12-21",
    "first_seen": "2026-11-19"
-  },
-  {
-   "id": "7ca0d9cfeec4",
-   "title": "Privacy & Compliance Counsel",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/privacy--compliance-counsel/5D.47D",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "Legal",
-   "function": "Finance & Legal",
-   "posted": "2026-12-20",
-   "first_seen": "2026-11-06"
   },
   {
    "id": "52cf8cfe82e9",
