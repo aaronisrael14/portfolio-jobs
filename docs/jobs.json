@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-27T10:23:40+00:00",
+ "updated_at": "2026-12-28T08:24:29+00:00",
  "baseline": "2026-11-02",
- "job_count": 149,
+ "job_count": 147,
  "companies": [
   {
    "name": "Able",
@@ -323,17 +323,6 @@
    "status": "ok"
   },
   {
-   "name": "Robusta",
-   "website": "https://home.robusta.dev/",
-   "careers_url": "https://home.robusta.dev/careers",
-   "sector": "Developer Tools",
-   "fund": "HVL",
-   "description": "Open-source platform for Kubernetes troubleshooting and automation.",
-   "logo": "",
-   "job_count": 2,
-   "status": "ok"
-  },
-  {
    "name": "Sedric",
    "website": "https://www.sedric.ai/",
    "careers_url": "https://www.comeet.com/jobs/sedric/0A.00F",
@@ -368,7 +357,7 @@
    "workplace": "Hybrid",
    "department": "Product",
    "function": "Product",
-   "posted": "2026-12-27",
+   "posted": "2026-12-28",
    "first_seen": "2026-11-02"
   },
   {
@@ -382,8 +371,50 @@
    "workplace": "Hybrid",
    "department": "Art",
    "function": "Design",
-   "posted": "2026-12-27",
+   "posted": "2026-12-28",
    "first_seen": "2026-12-18"
+  },
+  {
+   "id": "13b444036db6",
+   "title": "UI/UX Designer Lead",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/uiux-designer-lead/68.479",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Art",
+   "function": "Design",
+   "posted": "2026-12-28",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "27e0eaec7bf2",
+   "title": "Business Analyst",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/F8.67F",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "Analytics",
+   "function": "Data & AI",
+   "posted": "2026-12-28",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "7f14f54276db",
+   "title": "Account Executive - EMEA",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/account-executive---emea/33.37F",
+   "location": "UK- Remote",
+   "region": "Europe",
+   "remote": true,
+   "workplace": "Remote",
+   "department": "Sales",
+   "function": "Sales & BD",
+   "posted": "2026-12-28",
+   "first_seen": "2026-11-02"
   },
   {
    "id": "610fb2149d4d",
@@ -428,20 +459,6 @@
    "first_seen": "2026-11-06"
   },
   {
-   "id": "27e0eaec7bf2",
-   "title": "Business Analyst",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/F8.67F",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "Analytics",
-   "function": "Data & AI",
-   "posted": "2026-12-27",
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": "d4e1ffb263ae",
    "title": "Senior Account Manager",
    "company": "BigaBid",
@@ -454,6 +471,20 @@
    "function": "Sales & BD",
    "posted": "2026-12-27",
    "first_seen": "2026-11-02"
+  },
+  {
+   "id": "3f6b1dc417b0",
+   "title": "Machine Learning Engineer",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/machine-learning-engineer/52.E58",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Engineering",
+   "function": "Data & AI",
+   "posted": "2026-12-27",
+   "first_seen": "2026-11-19"
   },
   {
    "id": "7a89657160d8",
@@ -722,20 +753,6 @@
    "first_seen": "2026-11-17"
   },
   {
-   "id": "13b444036db6",
-   "title": "UI/UX Designer Lead",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/uiux-designer-lead/68.479",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Art",
-   "function": "Design",
-   "posted": "2026-12-22",
-   "first_seen": "2026-11-02"
-  },
-  {
    "id": "34240aa57806",
    "title": "Game Economy Team Lead (Solitaire)",
    "company": "Papaya",
@@ -946,20 +963,6 @@
    "first_seen": "2026-12-21"
   },
   {
-   "id": "3f6b1dc417b0",
-   "title": "Machine Learning Engineer",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/machine-learning-engineer/52.E58",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Engineering",
-   "function": "Data & AI",
-   "posted": "2026-12-21",
-   "first_seen": "2026-11-19"
-  },
-  {
    "id": "52cf8cfe82e9",
    "title": "Customer Service Manager",
    "company": "HAAT Delivery",
@@ -980,20 +983,6 @@
    "url": "https://www.comeet.com/jobs/bigabid/A4.003/account-executive---north-america/FC.F33",
    "location": "Remote- USA",
    "region": "United States",
-   "remote": true,
-   "workplace": "Remote",
-   "department": "Sales",
-   "function": "Sales & BD",
-   "posted": "2026-12-20",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "7f14f54276db",
-   "title": "Account Executive - EMEA",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/account-executive---emea/33.37F",
-   "location": "UK- Remote",
-   "region": "Europe",
    "remote": true,
    "workplace": "Remote",
    "department": "Sales",
@@ -1506,20 +1495,6 @@
    "first_seen": "2026-12-14"
   },
   {
-   "id": "0596a013000a",
-   "title": "Product Lead",
-   "company": "Sensi AI",
-   "url": "https://jobs.ashbyhq.com/sensi-ai/1a9933e4-8f7f-4dc0-9b5b-06e950690513",
-   "location": "Remote",
-   "region": "",
-   "remote": true,
-   "workplace": "Remote",
-   "department": "Research and Development",
-   "function": "Product",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-14"
-  },
-  {
    "id": "493f6c3362dd",
    "title": "Head of Platform",
    "company": "Sensi AI",
@@ -1560,6 +1535,20 @@
    "function": "Sales & BD",
    "posted": "2026-12-08",
    "first_seen": "2026-12-14"
+  },
+  {
+   "id": "ed5206d05a37",
+   "title": "Director of Product",
+   "company": "Sensi AI",
+   "url": "https://jobs.ashbyhq.com/sensi-ai/1a9933e4-8f7f-4dc0-9b5b-06e950690513",
+   "location": "Remote",
+   "region": "",
+   "remote": true,
+   "workplace": "Remote",
+   "department": "Research and Development",
+   "function": "Product",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-28"
   },
   {
    "id": "7b108bc6c12e",
@@ -2274,34 +2263,6 @@
    "function": "Operations",
    "posted": "2026-11-02",
    "first_seen": "2026-11-02"
-  },
-  {
-   "id": "4d5c1a006162",
-   "title": "Backend Tech Lead",
-   "company": "Robusta",
-   "url": "https://home.robusta.dev/careers/backend-tech-lead",
-   "location": "",
-   "region": "",
-   "remote": false,
-   "workplace": "",
-   "department": "",
-   "function": "Engineering",
-   "posted": "2026-10-28",
-   "first_seen": "2026-10-28"
-  },
-  {
-   "id": "31fbc5be3fc4",
-   "title": "AI Harness Engineer (Backend Developer)",
-   "company": "Robusta",
-   "url": "https://home.robusta.dev/careers/senior-backend-developer",
-   "location": "",
-   "region": "",
-   "remote": false,
-   "workplace": "",
-   "department": "",
-   "function": "Engineering",
-   "posted": "2026-10-28",
-   "first_seen": "2026-10-28"
   },
   {
    "id": "382969494c5d",
