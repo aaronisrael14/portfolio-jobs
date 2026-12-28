@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T08:24:29+00:00",
+ "updated_at": "2026-12-28T11:39:47+00:00",
  "baseline": "2026-11-02",
  "job_count": 147,
  "companies": [
@@ -389,6 +389,62 @@
    "first_seen": "2026-11-02"
   },
   {
+   "id": "e685781982a6",
+   "title": "Software Team Lead (Payments & Fraud)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/software-team-lead-payments--fraud/F4.477",
+   "location": "Poland",
+   "region": "Europe",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "R&D",
+   "function": "Engineering",
+   "posted": "2026-12-28",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "610fb2149d4d",
+   "title": "Senior Product Manager",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-product-manager/8D.675",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "Product",
+   "function": "Product",
+   "posted": "2026-12-28",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "7ca0d9cfeec4",
+   "title": "Privacy & Compliance Counsel",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/privacy--compliance-counsel/5D.47D",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "Legal",
+   "function": "Finance & Legal",
+   "posted": "2026-12-28",
+   "first_seen": "2026-11-06"
+  },
+  {
+   "id": "7a89657160d8",
+   "title": "Customer Support Agent (Native-Level English)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/customer-support-agent-native-level-english/D4.474",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "CX",
+   "function": "Customer Success",
+   "posted": "2026-12-28",
+   "first_seen": "2026-11-02"
+  },
+  {
    "id": "27e0eaec7bf2",
    "title": "Business Analyst",
    "company": "Papaya",
@@ -401,6 +457,20 @@
    "function": "Data & AI",
    "posted": "2026-12-28",
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "d4e1ffb263ae",
+   "title": "Senior Account Manager",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-account-manager/DD.277",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Growth",
+   "function": "Sales & BD",
+   "posted": "2026-12-28",
+   "first_seen": "2026-11-02"
   },
   {
    "id": "7f14f54276db",
@@ -417,20 +487,6 @@
    "first_seen": "2026-11-02"
   },
   {
-   "id": "610fb2149d4d",
-   "title": "Senior Product Manager",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-product-manager/8D.675",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "Product",
-   "function": "Product",
-   "posted": "2026-12-27",
-   "first_seen": "2026-12-16"
-  },
-  {
    "id": "adc3cf74e2e9",
    "title": "QA Automation Team Lead",
    "company": "Papaya",
@@ -445,34 +501,6 @@
    "first_seen": "2026-11-05"
   },
   {
-   "id": "7ca0d9cfeec4",
-   "title": "Privacy & Compliance Counsel",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/privacy--compliance-counsel/5D.47D",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "Legal",
-   "function": "Finance & Legal",
-   "posted": "2026-12-27",
-   "first_seen": "2026-11-06"
-  },
-  {
-   "id": "d4e1ffb263ae",
-   "title": "Senior Account Manager",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-account-manager/DD.277",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Growth",
-   "function": "Sales & BD",
-   "posted": "2026-12-27",
-   "first_seen": "2026-11-02"
-  },
-  {
    "id": "3f6b1dc417b0",
    "title": "Machine Learning Engineer",
    "company": "BigaBid",
@@ -485,20 +513,6 @@
    "function": "Data & AI",
    "posted": "2026-12-27",
    "first_seen": "2026-11-19"
-  },
-  {
-   "id": "7a89657160d8",
-   "title": "Customer Support Agent (Native-Level English)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/customer-support-agent-native-level-english/D4.474",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "CX",
-   "function": "Customer Success",
-   "posted": "2026-12-26",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "53c2ae2ff352",
@@ -1087,20 +1101,6 @@
    "function": "Sales & BD",
    "posted": "2026-12-17",
    "first_seen": "2026-12-18"
-  },
-  {
-   "id": "e685781982a6",
-   "title": "Software Team Lead (Payments & Fraud)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/software-team-lead-payments--fraud/F4.477",
-   "location": "Poland",
-   "region": "Europe",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "R&D",
-   "function": "Engineering",
-   "posted": "2026-12-17",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "88984fc71d15",
