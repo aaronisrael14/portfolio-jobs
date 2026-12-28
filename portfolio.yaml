@@ -228,14 +228,6 @@ companies:
     description: Mobile gaming platform turning popular games into skills-based, real money tournaments.
     careers: {type: comeet, slug: papayagaming, uid: "46.00B"}
 
-  - name: Robusta
-    website: https://home.robusta.dev/
-    sector: Developer Tools
-    fund: HVL
-    description: Open-source platform for Kubernetes troubleshooting and automation.
-    careers: {type: html, url: "https://home.robusta.dev/careers", link: "/careers/[a-z0-9-]+"}
-    note: Site announces "Robusta joins Freshworks"; decide whether it stays on the board
-
   - name: Sedric
     website: https://www.sedric.ai/
     sector: FinTech
