@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-28T11:39:47+00:00",
+ "updated_at": "2026-12-29T11:08:37+00:00",
  "baseline": "2026-11-02",
- "job_count": 147,
+ "job_count": 145,
  "companies": [
   {
    "name": "Able",
@@ -319,7 +319,7 @@
    "fund": "HVL",
    "description": "Mobile gaming platform turning popular games into skills-based, real money tournaments.",
    "logo": "",
-   "job_count": 10,
+   "job_count": 8,
    "status": "ok"
   },
   {
@@ -357,7 +357,77 @@
    "workplace": "Hybrid",
    "department": "Product",
    "function": "Product",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "610fb2149d4d",
+   "title": "Senior Product Manager",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-product-manager/8D.675",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "Product",
+   "function": "Product",
+   "posted": "2026-12-29",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "7ca0d9cfeec4",
+   "title": "Privacy & Compliance Counsel",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/privacy--compliance-counsel/5D.47D",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "Legal",
+   "function": "Finance & Legal",
+   "posted": "2026-12-29",
+   "first_seen": "2026-11-06"
+  },
+  {
+   "id": "34240aa57806",
+   "title": "Game Economy Team Lead (Solitaire)",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/game-economy-team-lead--solitaire/DF.270",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Games",
+   "function": "Product",
+   "posted": "2026-12-29",
+   "first_seen": "2026-11-02"
+  },
+  {
+   "id": "27e0eaec7bf2",
+   "title": "Business Analyst",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/F8.67F",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "Analytics",
+   "function": "Data & AI",
+   "posted": "2026-12-29",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "d4e1ffb263ae",
+   "title": "Senior Account Manager",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-account-manager/DD.277",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Growth",
+   "function": "Sales & BD",
+   "posted": "2026-12-29",
    "first_seen": "2026-11-02"
   },
   {
@@ -375,20 +445,6 @@
    "first_seen": "2026-12-18"
   },
   {
-   "id": "13b444036db6",
-   "title": "UI/UX Designer Lead",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/uiux-designer-lead/68.479",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Art",
-   "function": "Design",
-   "posted": "2026-12-28",
-   "first_seen": "2026-11-02"
-  },
-  {
    "id": "e685781982a6",
    "title": "Software Team Lead (Payments & Fraud)",
    "company": "Papaya",
@@ -403,74 +459,18 @@
    "first_seen": "2026-11-02"
   },
   {
-   "id": "610fb2149d4d",
-   "title": "Senior Product Manager",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-product-manager/8D.675",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "Product",
-   "function": "Product",
-   "posted": "2026-12-28",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "id": "7ca0d9cfeec4",
-   "title": "Privacy & Compliance Counsel",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/privacy--compliance-counsel/5D.47D",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "Legal",
-   "function": "Finance & Legal",
-   "posted": "2026-12-28",
-   "first_seen": "2026-11-06"
-  },
-  {
-   "id": "7a89657160d8",
-   "title": "Customer Support Agent (Native-Level English)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/customer-support-agent-native-level-english/D4.474",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "CX",
-   "function": "Customer Success",
-   "posted": "2026-12-28",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "27e0eaec7bf2",
-   "title": "Business Analyst",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/F8.67F",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "Analytics",
-   "function": "Data & AI",
-   "posted": "2026-12-28",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "d4e1ffb263ae",
-   "title": "Senior Account Manager",
+   "id": "cee9dad4ecac",
+   "title": "Senior Big Data Engineer",
    "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-account-manager/DD.277",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-big-data-engineer/1D.053",
    "location": "Israel",
    "region": "Israel",
    "remote": false,
    "workplace": "Hybrid",
-   "department": "Growth",
-   "function": "Sales & BD",
+   "department": "Engineering",
+   "function": "Data & AI",
    "posted": "2026-12-28",
-   "first_seen": "2026-11-02"
+   "first_seen": "2026-12-01"
   },
   {
    "id": "7f14f54276db",
@@ -627,20 +627,6 @@
    "first_seen": "2026-12-25"
   },
   {
-   "id": "cee9dad4ecac",
-   "title": "Senior Big Data Engineer",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-big-data-engineer/1D.053",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Engineering",
-   "function": "Data & AI",
-   "posted": "2026-12-24",
-   "first_seen": "2026-12-01"
-  },
-  {
    "id": "0b5456e5b9dc",
    "title": "Senior Software Engineer",
    "company": "Sensi AI",
@@ -765,20 +751,6 @@
    "function": "Engineering",
    "posted": "2026-12-22",
    "first_seen": "2026-11-17"
-  },
-  {
-   "id": "34240aa57806",
-   "title": "Game Economy Team Lead (Solitaire)",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/game-economy-team-lead--solitaire/DF.270",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Games",
-   "function": "Product",
-   "posted": "2026-12-22",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "85332bc2c764",
@@ -1061,8 +1033,8 @@
    "first_seen": "2026-12-18"
   },
   {
-   "id": "66b384c1fd4d",
-   "title": "People Operations & Business Partner",
+   "id": "039ba3a78a4b",
+   "title": "People Operations Specialist",
    "company": "Sensi AI",
    "url": "https://jobs.ashbyhq.com/sensi-ai/cd9ccb98-ce0d-4cb5-b901-0a98909155f4",
    "location": "Austin",
@@ -1072,7 +1044,7 @@
    "department": "General and Administrative",
    "function": "People",
    "posted": "2026-12-17",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-29"
   },
   {
    "id": "b0058b80d294",
