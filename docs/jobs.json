@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-29T11:08:37+00:00",
+ "updated_at": "2026-12-30T10:50:44+00:00",
  "baseline": "2026-11-02",
- "job_count": 145,
+ "job_count": 142,
  "companies": [
   {
    "name": "Able",
@@ -198,7 +198,7 @@
    "fund": "SCV I",
    "description": "Usage-based billing and modern AR platform helping SaaS businesses approach complex pricing and subscription models.",
    "logo": "",
-   "job_count": 4,
+   "job_count": 0,
    "status": "ok"
   },
   {
@@ -330,7 +330,7 @@
    "fund": "HVL",
    "description": "AI-based risk and compliance platform for FinTech applications.",
    "logo": "",
-   "job_count": 3,
+   "job_count": 4,
    "status": "ok"
   },
   {
@@ -347,18 +347,18 @@
  ],
  "jobs": [
   {
-   "id": "e2f2a09988af",
-   "title": "VP Product",
+   "id": "a2b0a740da47",
+   "title": "UI/UX Team Lead",
    "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/vp-product/4C.F6D",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/uiux-team-lead/F0.772",
    "location": "Tel Aviv",
    "region": "Israel",
    "remote": false,
    "workplace": "Hybrid",
-   "department": "Product",
-   "function": "Product",
-   "posted": "2026-12-29",
-   "first_seen": "2026-11-02"
+   "department": "Art",
+   "function": "Design",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-18"
   },
   {
    "id": "610fb2149d4d",
@@ -371,8 +371,64 @@
    "workplace": "On-site",
    "department": "Product",
    "function": "Product",
-   "posted": "2026-12-29",
+   "posted": "2026-12-30",
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "27e0eaec7bf2",
+   "title": "Business Analyst",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/F8.67F",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "Analytics",
+   "function": "Data & AI",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "cee9dad4ecac",
+   "title": "Senior Big Data Engineer",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-big-data-engineer/1D.053",
+   "location": "Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Engineering",
+   "function": "Data & AI",
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "033b1cd36da4",
+   "title": "Account Executive (Regtech, Fintech)",
+   "company": "Sedric",
+   "url": "https://www.comeet.com/jobs/sedric/0A.00F/account-executive-regtech-fintech/27.677",
+   "location": "New York",
+   "region": "United States",
+   "remote": true,
+   "workplace": "Remote",
+   "department": "Sales",
+   "function": "Sales & BD",
+   "posted": "2026-12-29",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "e2f2a09988af",
+   "title": "VP Product",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/vp-product/4C.F6D",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "Hybrid",
+   "department": "Product",
+   "function": "Product",
+   "posted": "2026-12-29",
+   "first_seen": "2026-11-02"
   },
   {
    "id": "7ca0d9cfeec4",
@@ -403,20 +459,6 @@
    "first_seen": "2026-11-02"
   },
   {
-   "id": "27e0eaec7bf2",
-   "title": "Business Analyst",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/F8.67F",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "Analytics",
-   "function": "Data & AI",
-   "posted": "2026-12-29",
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": "d4e1ffb263ae",
    "title": "Senior Account Manager",
    "company": "BigaBid",
@@ -431,20 +473,6 @@
    "first_seen": "2026-11-02"
   },
   {
-   "id": "a2b0a740da47",
-   "title": "UI/UX Team Lead",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/uiux-team-lead/F0.772",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Art",
-   "function": "Design",
-   "posted": "2026-12-28",
-   "first_seen": "2026-12-18"
-  },
-  {
    "id": "e685781982a6",
    "title": "Software Team Lead (Payments & Fraud)",
    "company": "Papaya",
@@ -457,20 +485,6 @@
    "function": "Engineering",
    "posted": "2026-12-28",
    "first_seen": "2026-11-02"
-  },
-  {
-   "id": "cee9dad4ecac",
-   "title": "Senior Big Data Engineer",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-big-data-engineer/1D.053",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Engineering",
-   "function": "Data & AI",
-   "posted": "2026-12-28",
-   "first_seen": "2026-12-01"
   },
   {
    "id": "7f14f54276db",
@@ -513,62 +527,6 @@
    "function": "Data & AI",
    "posted": "2026-12-27",
    "first_seen": "2026-11-19"
-  },
-  {
-   "id": "53c2ae2ff352",
-   "title": "Senior Fullstack Developer",
-   "company": "Vayu",
-   "url": "https://withvayu.com/job/senior-fullstack-developer/",
-   "location": "Tel Aviv, Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "",
-   "department": "",
-   "function": "Engineering",
-   "posted": "2026-12-24",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "id": "17ea2c1426ea",
-   "title": "Sales Development Representative",
-   "company": "Vayu",
-   "url": "https://withvayu.com/job/sales-development-representative/",
-   "location": "Tel Aviv, Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "",
-   "department": "",
-   "function": "Sales & BD",
-   "posted": "2026-12-24",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "id": "dbd3c0f3abcf",
-   "title": "R&D Team Lead",
-   "company": "Vayu",
-   "url": "https://withvayu.com/job/rd-team-lead/",
-   "location": "Tel Aviv, Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "",
-   "department": "",
-   "function": "Engineering",
-   "posted": "2026-12-24",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "id": "bb8c284c1923",
-   "title": "Customer Success & Support Specialist",
-   "company": "Vayu",
-   "url": "https://withvayu.com/job/support-specialist/",
-   "location": "Remote - EST",
-   "region": "United States",
-   "remote": true,
-   "workplace": "",
-   "department": "",
-   "function": "Customer Success",
-   "posted": "2026-12-24",
-   "first_seen": "2026-12-24"
   },
   {
    "id": "7680429096c9",
