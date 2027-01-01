@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-31T11:05:11+00:00",
+ "updated_at": "2027-01-01T11:13:13+00:00",
  "baseline": "2026-11-02",
- "job_count": 148,
+ "job_count": 143,
  "companies": [
   {
    "name": "Able",
@@ -198,7 +198,7 @@
    "fund": "SCV I",
    "description": "Usage-based billing and modern AR platform helping SaaS businesses approach complex pricing and subscription models.",
    "logo": "",
-   "job_count": 4,
+   "job_count": 0,
    "status": "ok"
   },
   {
@@ -330,7 +330,7 @@
    "fund": "HVL",
    "description": "AI-based risk and compliance platform for FinTech applications.",
    "logo": "",
-   "job_count": 4,
+   "job_count": 3,
    "status": "ok"
   },
   {
@@ -347,60 +347,32 @@
  ],
  "jobs": [
   {
-   "id": "53c2ae2ff352",
-   "title": "Senior Fullstack Developer",
-   "company": "Vayu",
-   "url": "https://withvayu.com/job/senior-fullstack-developer/",
-   "location": "Tel Aviv, Israel",
+   "id": "e2f2a09988af",
+   "title": "VP Product",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/vp-product/4C.F6D",
+   "location": "Tel Aviv",
    "region": "Israel",
    "remote": false,
-   "workplace": "",
-   "department": "",
-   "function": "Engineering",
-   "posted": "2026-12-31",
-   "first_seen": "2026-12-31"
+   "workplace": "Hybrid",
+   "department": "Product",
+   "function": "Product",
+   "posted": "2027-01-01",
+   "first_seen": "2026-11-02"
   },
   {
-   "id": "17ea2c1426ea",
-   "title": "Sales Development Representative",
-   "company": "Vayu",
-   "url": "https://withvayu.com/job/sales-development-representative/",
-   "location": "Tel Aviv, Israel",
+   "id": "d4e1ffb263ae",
+   "title": "Senior Account Manager",
+   "company": "BigaBid",
+   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-account-manager/DD.277",
+   "location": "Israel",
    "region": "Israel",
    "remote": false,
-   "workplace": "",
-   "department": "",
+   "workplace": "Hybrid",
+   "department": "Growth",
    "function": "Sales & BD",
-   "posted": "2026-12-31",
-   "first_seen": "2026-12-31"
-  },
-  {
-   "id": "dbd3c0f3abcf",
-   "title": "R&D Team Lead",
-   "company": "Vayu",
-   "url": "https://withvayu.com/job/rd-team-lead/",
-   "location": "Tel Aviv, Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "",
-   "department": "",
-   "function": "Engineering",
-   "posted": "2026-12-31",
-   "first_seen": "2026-12-31"
-  },
-  {
-   "id": "bb8c284c1923",
-   "title": "Customer Success & Support Specialist",
-   "company": "Vayu",
-   "url": "https://withvayu.com/job/support-specialist/",
-   "location": "Remote - EST",
-   "region": "United States",
-   "remote": true,
-   "workplace": "",
-   "department": "",
-   "function": "Customer Success",
-   "posted": "2026-12-31",
-   "first_seen": "2026-12-31"
+   "posted": "2027-01-01",
+   "first_seen": "2026-11-02"
   },
   {
    "id": "a2b0a740da47",
@@ -515,34 +487,6 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "033b1cd36da4",
-   "title": "Account Executive (Regtech, Fintech)",
-   "company": "Sedric",
-   "url": "https://www.comeet.com/jobs/sedric/0A.00F/account-executive-regtech-fintech/27.677",
-   "location": "New York",
-   "region": "United States",
-   "remote": true,
-   "workplace": "Remote",
-   "department": "Sales",
-   "function": "Sales & BD",
-   "posted": "2026-12-29",
-   "first_seen": "2026-12-30"
-  },
-  {
-   "id": "e2f2a09988af",
-   "title": "VP Product",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/vp-product/4C.F6D",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Product",
-   "function": "Product",
-   "posted": "2026-12-29",
-   "first_seen": "2026-11-02"
-  },
-  {
    "id": "34240aa57806",
    "title": "Game Economy Team Lead (Solitaire)",
    "company": "Papaya",
@@ -553,20 +497,6 @@
    "workplace": "Hybrid",
    "department": "Games",
    "function": "Product",
-   "posted": "2026-12-29",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "d4e1ffb263ae",
-   "title": "Senior Account Manager",
-   "company": "BigaBid",
-   "url": "https://www.comeet.com/jobs/bigabid/A4.003/senior-account-manager/DD.277",
-   "location": "Israel",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "Hybrid",
-   "department": "Growth",
-   "function": "Sales & BD",
    "posted": "2026-12-29",
    "first_seen": "2026-11-02"
   },
