@@ -1,7 +1,7 @@
 {
- "updated_at": "2027-01-01T11:13:13+00:00",
+ "updated_at": "2027-01-02T10:28:57+00:00",
  "baseline": "2026-11-02",
- "job_count": 143,
+ "job_count": 147,
  "companies": [
   {
    "name": "Able",
@@ -198,7 +198,7 @@
    "fund": "SCV I",
    "description": "Usage-based billing and modern AR platform helping SaaS businesses approach complex pricing and subscription models.",
    "logo": "",
-   "job_count": 0,
+   "job_count": 4,
    "status": "ok"
   },
   {
@@ -347,6 +347,76 @@
  ],
  "jobs": [
   {
+   "id": "53c2ae2ff352",
+   "title": "Senior Fullstack Developer",
+   "company": "Vayu",
+   "url": "https://withvayu.com/job/senior-fullstack-developer/",
+   "location": "Tel Aviv, Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Engineering",
+   "posted": "2027-01-02",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "17ea2c1426ea",
+   "title": "Sales Development Representative",
+   "company": "Vayu",
+   "url": "https://withvayu.com/job/sales-development-representative/",
+   "location": "Tel Aviv, Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Sales & BD",
+   "posted": "2027-01-02",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "dbd3c0f3abcf",
+   "title": "R&D Team Lead",
+   "company": "Vayu",
+   "url": "https://withvayu.com/job/rd-team-lead/",
+   "location": "Tel Aviv, Israel",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "",
+   "department": "",
+   "function": "Engineering",
+   "posted": "2027-01-02",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "bb8c284c1923",
+   "title": "Customer Success & Support Specialist",
+   "company": "Vayu",
+   "url": "https://withvayu.com/job/support-specialist/",
+   "location": "Remote - EST",
+   "region": "United States",
+   "remote": true,
+   "workplace": "",
+   "department": "",
+   "function": "Customer Success",
+   "posted": "2027-01-02",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "27e0eaec7bf2",
+   "title": "Business Analyst",
+   "company": "Papaya",
+   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/F8.67F",
+   "location": "Tel Aviv",
+   "region": "Israel",
+   "remote": false,
+   "workplace": "On-site",
+   "department": "Analytics",
+   "function": "Data & AI",
+   "posted": "2027-01-02",
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": "e2f2a09988af",
    "title": "VP Product",
    "company": "Papaya",
@@ -415,20 +485,6 @@
    "function": "Design",
    "posted": "2026-12-31",
    "first_seen": "2026-12-31"
-  },
-  {
-   "id": "27e0eaec7bf2",
-   "title": "Business Analyst",
-   "company": "Papaya",
-   "url": "https://www.comeet.com/jobs/papayagaming/46.00B/business-analyst/F8.67F",
-   "location": "Tel Aviv",
-   "region": "Israel",
-   "remote": false,
-   "workplace": "On-site",
-   "department": "Analytics",
-   "function": "Data & AI",
-   "posted": "2026-12-31",
-   "first_seen": "2026-12-15"
   },
   {
    "id": "ea63f30d9e33",
